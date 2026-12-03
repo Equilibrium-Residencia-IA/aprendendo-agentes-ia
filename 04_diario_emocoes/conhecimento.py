@@ -194,5 +194,10 @@ if __name__ == "__main__":
     elif comando == "buscar" and len(sys.argv) > 2:
         for doc, meta, score in buscar(abrir_colecao(), " ".join(sys.argv[2:]), min_score=0.0):
             print(f"[{score:.2f}] {meta['fonte_id']}#{meta['chunk']}: {doc[:200]}\n")
+    elif comando == "comparar-chunks":
+        from conhecimento_experimento import executar
+
+        executar(sys.argv[2:], RECURSOS_DIR, FONTES)
     else:
         print('Uso: conhecimento.py indexar | buscar "pergunta"')
+        print('     conhecimento.py comparar-chunks --saida PASTA_NOVA')
