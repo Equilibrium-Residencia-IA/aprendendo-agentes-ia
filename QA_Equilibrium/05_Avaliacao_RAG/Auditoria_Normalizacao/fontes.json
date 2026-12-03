@@ -1,0 +1,44 @@
+[
+  {
+    "id": "OPAS_ESTRESSE",
+    "arquivo": "FAZER O QUE IMPORTA EM TEMPO DE ESTRESSE.pdf",
+    "sha256": "c01ecfed7ac71d1e7d6b7329c538124902837165e3b18bc760c54bd3f514587f",
+    "bytes": 21070965,
+    "redistribuicao": "permissão para este derivado não confirmada"
+  },
+  {
+    "id": "SCHERER_2005",
+    "arquivo": "2005_Scherer_SSI.pdf",
+    "sha256": "ee3a3cc892edc247a40ec733c9a3b751a30f5c352716c8bfbc083077a19a45f7",
+    "bytes": 266095,
+    "redistribuicao": "permissão para este derivado não confirmada"
+  },
+  {
+    "id": "ZANON_2013",
+    "arquivo": "Desenvolvimento e validação de uma escala de afetos positivos e negativos.pdf",
+    "sha256": "b303ad2a56c443a5311eb8785019219be570cd1c5da4475d9039f2e16f422432",
+    "bytes": 276544,
+    "redistribuicao": "permissão para este derivado não confirmada"
+  },
+  {
+    "id": "OLIVEIRA_2013_NORMAS",
+    "arquivo": "Normas de Alerta e Valência para 908 Palavras da Língua Portuguesa.pdf",
+    "sha256": "db4317fef96d32930b8985fbcdcd520727bfb2384a1b97dd8fa3b57f3aaea009",
+    "bytes": 798587,
+    "redistribuicao": "permissão para este derivado não confirmada"
+  },
+  {
+    "id": "BIG5_MARCADORES_2012",
+    "arquivo": "Evidências de Validade de Marcadores Reduzidos para a Avaliação da  Personalidade no Modelo dos Cinco Grandes Fatores.pdf",
+    "sha256": "2d9f5e472e0a7b2cd3f48ae15a4a18056722a19971435c5fcb1ec5994bd033da",
+    "bytes": 371232,
+    "redistribuicao": "permissão para este derivado não confirmada"
+  },
+  {
+    "id": "ERQ_IDOSOS",
+    "arquivo": "Evidências de Validade de Marcadores Reduzidos para a Avaliação da  Personalidade no Modelo dos Cinco Grandes Fatores1.pdf",
+    "sha256": "12a0bd40a37c640d8ad36bbfbf788e3044607af718df6b996962c7624110c235",
+    "bytes": 364327,
+    "redistribuicao": "permissão para este derivado não confirmada"
+  }
+]
