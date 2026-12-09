@@ -185,14 +185,20 @@ def consultar_conhecimento(pergunta: str) -> str:
     buscar_memoria) nem para interpretar o que ela sente: as fontes são gerais, não sobre ela.
     - pergunta: o conceito ou dúvida, em linguagem natural.
     """
-    achados = conhecimento.buscar(obter_colecao_conhecimento(), pergunta)
+    
+    from conhecimento_e5 import buscar as buscar_e5
+
+    achados = buscar_e5(pergunta, versao="B", top_k=5)
     if not achados:
-        return "Nenhuma fonte relevante encontrada. Responda sem citar fontes e sem inventar."
+        return "Nenhuma fonte relevante encontrada."
+
     linhas = [
-        f"- [{meta['titulo']}] {trecho}\n  Limite desta fonte: {meta['limitacao']}"
-        for trecho, meta, _ in achados
+        f"- [{item['titulo']}] {item['trecho']}\n"
+        f"  Limite desta fonte: {item['limitacao']}"
+        for item in achados
     ]
     return "\n".join(linhas)
+
 
 
 tools = [registrar_momento, buscar_memoria, lembrar_fato, consultar_conhecimento]

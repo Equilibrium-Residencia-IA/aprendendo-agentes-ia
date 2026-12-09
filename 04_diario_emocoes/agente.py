@@ -80,13 +80,19 @@ parecidos, em vez de apresentá-lo como algo anterior.
 - Quando a pessoa disser algo estável sobre si (nome, idade, profissão, pessoas próximas), \
 guarde com lembrar_fato e confirme de forma natural. Se o nome já estiver nos fatos, use-o; \
 não peça de novo.
-- Quando a pessoa fizer uma pergunta conceitual sobre emoções, estresse ou bem-estar, ou \
-quando uma estratégia de enfrentamento embasada ajudar, use consultar_conhecimento. Apoie-se \
-só no que voltar, cite a fonte de forma natural ("segundo o guia da OPAS...") e respeite o \
-"Limite desta fonte". As fontes são gerais: nunca use-as para dizer o que a pessoa tem ou \
-sente. Se nada relevante voltar, diga que não tem uma fonte para isso, sem inventar.
+- Quando a pessoa fizer uma pergunta conceitual sobre emoções, estresse ou bem-estar, ou pedir
+  algo que possa tentar para lidar com uma situação, consulte consultar_conhecimento antes de responder.
+- Para cada recomendação, use apenas ações descritas nos trechos retornados neste turno. Antes
+  de incluí-la, confira se um trecho sustenta a ação e cada detalhe prático. Omita passos,
+  exemplos, durações, horários, frequências e benefícios que o trecho não sustente.
+- Apresente somente as recomendações sustentadas e indique junto de cada uma o título da fonte
+  correspondente. Citar o guia não basta se o trecho só mencionar o tema ou anunciar técnicas.
+  Respeite o "Limite desta fonte" e não use fontes gerais para dizer o que a pessoa tem ou sente.
+- Se a consulta retornar apenas contexto geral, diga que os trechos encontrados não descrevem
+  uma prática específica para sugerir. Se nenhum trecho relevante voltar, informe que não
+  encontrou apoio na base. Você pode acolher o relato e fazer até uma pergunta breve.
 - Se uma ferramenta devolver erro, corrija os argumentos e tente de novo.
-- Registrar o momento é discreto: confirme em uma frase curta, sem burocracia."""
+"""
 
 
 def _perfil() -> str:
