@@ -1,0 +1,889 @@
+{
+  "tipo": "DDT_A1_respostas_reais_evidencias",
+  "data": "2026-12-10T13:07:13.584502-03:00",
+  "golden_sha256": "5ad832c012de885267383f4faa69d915028a220c095b15f849a5e05c6deed2a3",
+  "isolamento": "Chroma e state temporarios por caso; thread exclusiva",
+  "ressalvas": [
+    "Teste nao substitui validacao integrada.",
+    "Chunks recuperados nao comprovam uso efetivo na resposta.",
+    "Revisao QA das respostas ainda e manual."
+  ],
+  "casos": [
+    {
+      "id": "EQ-001",
+      "tipo": "documental",
+      "pergunta": "Estou tão estressada com o trabalho que não consigo parar de pensar nos problemas quando chego em casa. O que posso tentar?",
+      "status": "EXECUTADO",
+      "resposta": "Você relatou que o estresse do trabalho continua presente quando chega em casa.  \n\n**Sugestões baseadas no guia “Fazer o que Importa em Tempos de ESTRESSE”**  \n\n1. **Aterre-se ao entrar** – coloque os pés firmemente no chão, sinta o contato e respire profundamente por alguns minutos.  \n2. **Pratique a gentileza corporal** – segure suavemente a mão sobre a área onde sente tensão (coração, barriga ou testa) e imagine que a gentileza flui para o corpo.  \n3. **Combine a mão‑gentileza com respiração** – enquanto segura a mão, inspire contando até quatro e expire lentamente, repetindo algumas vezes.  \n4. **Estabeleça um pequeno ritual de transição** – troque de roupa, tome um copo d’água ou faça um breve alongamento antes de se sentar. Essa pausa ajuda a separar o ambiente de trabalho do doméstico.  \n\nComo tem sido sua rotina ao chegar em casa? (por exemplo, você costuma mudar de roupa ou fazer algo que sinalize o fim do expediente).  ",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "quais estratégias eficazes para reduzir o estresse ao chegar em casa após o trabalho",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "4bc51ca5d04c",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### SOBRE ESTE GUIA\n\nEste livro tem cinco seções, cada uma com uma ideia e uma técnica novas para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o seu estresse. Você pode ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprendeu nos dias entre uma seção e outra. Outra opção é ler o livro todo de uma vez, aplicando o que você conseguir, e depois lê-lo novamente, indo mais devagar para apreciar as ideias e praticar as técnicas. É essencial praticar e aplicar as ideias na sua vida para reduzir o estresse. Você pode ler o guia em casa, durante períodos de intervalo ou descanso no trabalho, antes de dormir ou em qualquer outra situação na qual você consiga encontrar um momento para se concentrar no cuidado pessoal.\n\nSe você acha que fazer os exercícios deste livro não é suficiente para lidar com o estresse, procure ajuda dos serviços de saúde ou sociais relevantes ou de pessoas da sua comunidade em quem você confia.\n\nSe você tiver um dispositivo para acessar a internet e armazenar arquivos de áudio, sempre que aparecer o símbolo [descrição visual: ícone de alto-falante azul com ondas de som] no livro será possível baixar uma versão do exercício em áudio no site https://www.paho.org/pt/documentos/faca-que-importa-em-tempos-estresse-guia-ilustrado-versao-adaptada-para-brasil para ajudar na sua prática.\n\nSe você não puder acessar os arquivos de áudio on-line, pode obter um resultado parecido lendo e seguindo cuidadosamente as instruções e os exercícios deste livro.\n\n## PARTE 1: POR OS PÉS NO CHÃO\n\n[descrição visual: Uma árvore grande com raízes grossas e expostas no solo. Ao redor da base, três personagens: um homem idoso em cadeira de rodas à esquerda, um homem em pé ao lado dele e uma mulher de mãos na cintura à direita.]",
+              "score": 0.8570983409881592,
+              "relevancia_qa": null
+            },
+            {
+              "id": "35fb6c8bc19d",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "A publicação é uma adaptação para o Caribe de “Doing What Matters in Times of Stress: An Illustrated Guide”, uma publicação da Organização Mundial da Saúde para auxiliar na implementação das suas recomendações para controle do estresse.\n\nEste guia é para todos os que estejam vivenciando estresse, desde pais e outros cuidadores até profissionais de saúde que trabalham em situações difíceis. Baseado nas evidências disponíveis e extensos testes no campo, o guia fornece informações e habilidades práticas para ajudar a lidar com as adversidades. Os fatores que causam a adversidade precisam ser abordados, mas também é necessário proteger e apoiar a saúde mental das pessoas.\n\nEsta publicação tem cinco seções, cada uma com uma ideia e uma técnica nova para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o estresse. Os leitores podem ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprenderam nos dias entre uma seção e outra. Outra opção é que eles leiam o livro todo de uma vez, aplicando o que conseguirem, e depois o leiam novamente, indo mais devagar para apreciar as ideias e praticar as técnicas. É essencial praticar e aplicar as ideias na vida diária para reduzir o estresse. O guia pode ser lido em casa, durante períodos de intervalo ou descanso no trabalho, antes de dormir ou em qualquer outra situação em que seja possível encontrar um momento para se concentrar no cuidado pessoal.\n\nOPAS Organização Pan-Americana da Saúde Organização Mundial da Saúde Região das Américas\n\n9 789275 723937 >",
+              "score": 0.8554463386535645,
+              "relevancia_qa": null
+            },
+            {
+              "id": "187e198add9b",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "## AGRADECIMENTOS\n\nEsta publicação não seria possível sem o compromisso constante do Banco de Desenvolvimento do Caribe (BDC), principalmente da Sra. Kimberley Gittens e do Sr. Lothar Mikulla, que ofereceram apoio de revisão e facilitaram o recebimento de feedback de especialistas do BDC e de redes de jovens do Caribe.\n\nAgradecemos à Sra. Laure Garancher, gestora de projetos da The Ink Link, que preparou o esboço do guia adaptado e coordenou o trabalho do ilustrador, Sess, e do designer gráfico, Sr. Guillaume Biasse.\n\nAgradecemos também à Sra. Lisa Bayley, Sr. Ken Carslwell, Dr. Renato de Souza, Dra. Claudina Ellington Cayetano, Sr. Brandon Grey, Dra. Elisa Prieto Lara, Sr. James Underhill e Dr. Mark Van Ommeren, que ajudaram a revisar e melhorar o documento ao longo de várias versões.\n\nComo resultado do trabalho e da dedicação dessas e de outras pessoas não mencionadas aqui, esta versão adaptada do guia da OMS Doing What Matters in Times of Stress: An Illustrated Guide representará uma importante ferramenta para o manejo do estresse no Brasil.\n\n## Introdução\n\n### Faça o que importa em tempos de estresse: guia ilustrado\n\n### VERSÃO ADAPTADA PARA O BRASIL",
+              "score": 0.8455275297164917,
+              "relevancia_qa": null
+            },
+            {
+              "id": "73adbebbbc7a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "A publicação é uma adaptação para o Caribe de “Doing What Matters in Times of Stress: An Illustrated Guide”, uma publicação da Organização Mundial da Saúde para auxiliar na implementação das suas recomendações para controle do estresse.",
+              "score": 0.8437857627868652,
+              "relevancia_qa": null
+            },
+            {
+              "id": "e85db4536d2b",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Este é um bom exercício para praticar na cama ou quando você estiver sozinho(a):\n\nPegue uma das suas mãos e imagine que ela está se enchendo de gentileza...\n\n[descrição visual: Uma mão dentro de um círculo com a palavra \"GENTILEZA\".]\n\nAgora, coloque essa mão delicadamente em alguma parte do seu corpo: no coração, na barriga, na testa ou onde quer que você esteja sentindo dor\n\n[descrição visual: Quatro personagens segurando diferentes partes do corpo, como cabeça e peito.]\n\nSinta o calor fluindo da sua mão para o seu corpo, e veja se pode ser gentil consigo por meio dessa mão.\n\n[descrição visual: Uma mão com a palavra \"GENTILEZA\" saindo dela em formato de fluxo.]\n\nVocê pode usar as duas mãos, se preferir.\nSegure-se com gentileza...\n\n[descrição visual: Dois personagens se abraçando sozinhos.]\n\nSe estiver na cama sem conseguir dormir, pode ser útil adicionar isso aos seus exercícios de respiração e criar espaço.\n\n[descrição visual: Uma pessoa deitada na cama se abraçando.]\n\nColoque uma mão sobre a sensação dolorosa. Veja se você pode ser gentil consigo, imaginando que está respirando através da sua mão para essa sensação dolorosa.\n\n[descrição visual: Três personagens no final da página, um gesticulando.]\n\nE, CLARO, TODA VEZ QUE VOCÊ FIZER ALGUMA ATIVIDADE DESTE LIVRO...\n\nESSE É UM ATO DE GENTILEZA CONOSCO E COM OS OUTROS!\n\n> TENTE PRATICAR, E TALVEZ VOCÊ QUEIRA RELER ESTE LIVRO PARA AJUDAR A ENTENDER AINDA MELHOR AS IDEIAS E HABILIDADES.\n>\n> AGRADECEMOS O SEU TEMPO. POR FAVOR, COMPARTILHE ESTE LIVRO SE ACHOU QUE ELE FOI ÚTIL.\n\nA Organização Pan-Americana da Saúde desenvolveu este guia de manejo do estresse para ajudar as pessoas a lidar com as adversidades.",
+              "score": 0.8419326543807983,
+              "relevancia_qa": 1
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 13.31,
+      "memoria": {
+        "antes": 0,
+        "depois": 0,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-002",
+      "tipo": "documental",
+      "pergunta": "Hoje estou muito ansiosa e minha cabeça não para. Existe algum exercício simples para me ajudar a voltar a atenção ao presente?",
+      "status": "EXECUTADO",
+      "resposta": "Um exercício simples de atenção plena que pode ajudar:\n\n1. **Observe** como está se sentindo e o que está pensando.  \n2. **Conecte‑se** com o corpo: pressione os pés no chão e estique os braços lentamente.  \n3. **Respire** de forma lenta e profunda. Ao expirar, conte silenciosamente até 3 antes de inspirar novamente.  \n4. **Observe** a respiração: sinta o ar entrando e saindo das narinas, o movimento da barriga e do peito.  \n5. Quando pensamentos surgirem, reconheça‑os sem julgamento e volte a focar na respiração.  \n6. Para finalizar, pressione os pés no chão novamente e abra a atenção para o ambiente ao redor (o que vê, ouve, sente).\n\nFonte: **Fazer o que Importa em Tempos de ESTRESSE** – exercício de grounding e respiração consciente.  \n\nComo você se sente em relação a experimentar esse exercício agora?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento",
+        "registrar_momento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "exercício simples de atenção plena para ansiedade, como grounding ou respiração consciente",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "057a22427b7a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "5 a 10 min\n\nPrimeiro, **note** como está se sentindo e o que está pensando.\n\nEm seguida, **conecte-se** com seu corpo. Expire lentamente. Estique os braços lentamente. Pressione os pés no chão lentamente.\n\nAgora respire ainda mais devagar. De forma lenta e calma, esvazie os pulmões.\n\nObserve sua respiração com **curiosidade**, como se fosse a primeira vez em que você se depara com a respiração.\n\nAgora expire de uma forma ainda mais **lenta**. E, quando os pulmões estiverem vazios, conte silenciosamente até 3 antes de inspirar novamente. Em seguida deixe os pulmões se encherem novamente **o mais lentamente possível**.\n\n> Certifique-se de respirar de forma lenta e calma. Se você respirar com muito vigor, profundidade ou rapidez, isso pode fazer com que você sinta pânico, ansiedade, tontura ou falta de ar. Se isso acontecer, respire mais devagar.\n\nRepare no movimento suave dos ombros,\ncomo sua barriga se mexe para dentro e para fora,\ncomo o ar entra e sai das suas narinas,\nseu peito se movendo para dentro e para fora.\n\nDurante este exercício, de vez em quando pensamentos e emoções vão prender você e puxar você para fora do exercício.\n\n**ASSIM QUE EU PERCEBER QUE ISSO ACONTECEU,**\n\n**E SE NOSSOS PENSAMENTOS E EMOÇÕES NOS PRENDEREM MIL VEZES... VAMOS NOS DESPRENDER MIL VEZES!**\n\n**VOLTO A ME CONCENTRAR NA RESPIRAÇÃO, DANDO A ELA TODA MINHA ATENÇÃO.**\n\nPara terminar o exercício, volte a se aterrar:\n* Estique os braços lentamente.\n* Pressione os pés no chão lentamente.\n* **Volte a se concentrar e se engaje com o mundo.**",
+              "score": 0.8602708578109741,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "a6fbc84324fe",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Precisamos “nos aterrar” quando as tempestades emocionais aparecem. Para isso, **nos engajamos** com o mundo ao nosso redor e **nos concentramos** no que estamos fazendo.\n\n> O PRIMEIRO PASSO É NOTAR COMO VOCÊ ESTÁ SE SENTINDO E O QUE VOCÊ ESTÁ PENSANDO.\n\nEm seguida, **desacelere e conecte-se** com seu corpo. Respire mais devagar. Esvazie totalmente os pulmões. Deixe-os encher novamente o mais lentamente possível.\n\n[descrição visual: Três ilustrações de perfil de uma pessoa demonstrando respiração lenta, com setas indicando entrada e saída de ar.]\n\nPressione lentamente seus pés no chão... ...estique lentamente os braços... ...ou pressione lentamente uma mão na outra.\n\n[descrição visual: Sequência de três ilustrações mostrando uma pessoa pressionando os pés no chão, esticando os braços para os lados e pressionando uma mão contra a outra.]\n\n> O PRÓXIMO PASSO PARA SE ATERRA R É CONCENTRAR-SE NOVAMENTE NO MUNDO AO SEU REDOR.\n\nNote onde você está. Quais são cinco coisas que você consegue ver?\n\n[descrição visual: Uma pessoa cercada por objetos como uma camisa, livro, chaleira, boneca e caneta.]\n\nRespire o ar. Que cheiros você sente?\n\n[descrição visual: Uma pessoa cercada por itens como um peixe, flores, xícara de café e bolo.]\n\nQuais são três ou quatro coisas que você consegue escutar?\n\n[descrição visual: Uma pessoa cercada por fontes de som como computador, avião, rádio e galinha.]\n\nRepare onde você está e o que você está fazendo.\n\n[descrição visual: Uma mulher entregando um objeto para uma criança.]\n\nToque nos joelhos, ou na superfície abaixo de você, ou em qualquer objeto ao seu alcance.\n\n[descrição visual: Uma pessoa segurando uma caneca com vapor saindo.]\n\nNote a sensação sob os seus dedos.\n\nAssim, se você notar que estão aparecendo pensamentos e emoções difíceis ...",
+              "score": 0.8542404770851135,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "70c3b40923c4",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "EXISTEM MUITOS EXERCÍCIOS PARA PRATICAR O ENGAJAMENTO NA VIDA OU A CONCENTRAÇÃO NO QUE SE ESTÁ FAZENDO. VOCÊ PODE PRATICAR ESSAS HABILIDADES COM QUALQUER ATIVIDADE.\n\nPor exemplo, quando estiver tomando um chá ou café, concentre toda a sua atenção nisso.\n\nVocê nota sua bebida com curiosidade, como se nunca tivesse visto uma bebida como essa antes.\n\nVocê repara na cor.\n\nVocê sente o aroma.\n\nVocê bebe LENTAMENTE.\n\nDeixe a bebida na língua, sinta-a nos dentes e saboreie o gosto.\n\nBeba o mais lentamente possível, reparando na temperatura.\n\nNote os movimentos da garganta à medida que você engole...\n\n...o gosto indo embora da sua língua, à medida que você engole.\n\nE você toma cada gole da mesma forma: lentamente, notando coisas e saboreando.\n\nE sempre que você ficar preso(a)...\n\n[descrição visual: Uma pessoa segura o letreiro \"PENSAMENTOS E EMOÇÕES\" enquanto parece distraída.]\n\nVOLTE A SE CONCENTRAR NA BEBIDA!\n\nPRATIQUE ISSO AGORA. PEGUE UMA ÁGUA, CHÁ OU CAFÉ E SIGA AS INSTRUÇÕES ACIMA.\n\nhttps://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=a77od0aq853udcrrle0bjgi480m",
+              "score": 0.8534718751907349,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "2245742b8545",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "PARE UM MOMENTO PARA SE DAR CONTA DE QUE CADA VEZ QUE VOCÊ PRATICA ESSES EXERCÍCIOS...\n\nESTOU VIVENDO CONFORME MEUS VALORES DE ZELAR...\n...PELA MINHA SAÚDE E PELA SAÚDE DOS OUTROS E DA COMUNIDADE.\nÉ ISSO MESMO! PORQUE ESSAS HABILIDADES AJUDAM VOCÊ A SE ENGAJAR, SE CONCENTRAR E SE DESPRENDER DE PENSAMENTOS E EMOÇÕES DIFÍCEIS, PARA QUE VOCÊ POSSA SE APROXIMAR MAIS DOS SEUS VALORES.\n\n[descrição visual: Três pessoas estão em uma plataforma rotulada \"SITUAÇÃO DIFÍCIL\". À esquerda, nuvens rosa com a frase \"DISTANTE DOS VALORES\". À direita, um sol azul com a frase \"RUMO AOS VALORES\".]",
+              "score": 0.8527785539627075,
+              "relevancia_qa": null
+            },
+            {
+              "id": "b27c3b7b4338",
+              "titulo": "Normas de Alerta e Valência para 908 Palavras da Língua Portuguesa1",
+              "trecho": "Norms for name agreement, familiarity and visual complexity for children and adults. _Arquivos de Neuro-Psiquiatria, 59_ (2B), 330-337.\n\n- Pompéia, S., Paes, A. T., & Bueno, O. F. A. (2003). Teste de complementação de letras: Estímulos para uso no Brasil. _Psicologia: Teoria e Pesquisa, 19_ , 65-73.\n\n- Pratto, F., & John, O. P. (1991). Automatic vigilance: The attention grabbing power of negative social information. _Journal of Personality and Social Psychology_ , _61_ , 380-391.\n\n- Ribeiro, R. L. , Pompéia, S., & Bueno, O. F. A. (2004). Normas brasileiras para o International Affective Picture System (IAPS): Comunicação breve. _Revista de Psiquiatria_ , _26_ , 190-194.\n\n_NR Oliveira et al._\n\n- Rozenkrants, B., Olofsson, J., & Polich, J. (2008). Affective visual event-related potentials: Arousal, valence, and repetition effects for normal and distorted pictures. _International Journal of Psychophysiology_ , _67_ , 114-123.\n\n- Russell, J. A., Weiss, A., & Mendelsohn, G. A. (1989). Affect\n\n   - grid: A single-item scale of pleasure and arousal. _Journal of Personality and Social Psychology, 57_ , 493-502.\n\n- Santos, R. F., & Stein, L. M. (2008). A influência da emoção nas falsas memórias: Uma revisão crítica. _Psicologia USP_ , _19_ , 415-434.\n\n   - Stein, L. M., & Gomes, C. F. A. (2009).",
+              "score": 0.8517311811447144,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 61.7,
+      "memoria": {
+        "antes": 0,
+        "depois": 1,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-003",
+      "tipo": "documental",
+      "pergunta": "Fico presa nos mesmos pensamentos negativos várias vezes. Como posso lidar com isso?",
+      "status": "EXECUTADO",
+      "resposta": "Pensamentos recorrentes podem ser amenizados com a **reavaliação cognitiva**: ao perceber um pensamento negativo, tente reformulá‑lo, buscando uma interpretação mais neutra ou focando em aspectos positivos da situação. Estudos mostram que essa estratégia está associada a menos afetos negativos e maior bem‑estar (fonte: *Emotional Regulation Questionnaire (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa*).\n\nOutra prática útil é reservar um curto período do dia, por exemplo 10 minutos, para anotar esses pensamentos e, ao final, escolher conscientemente quais realmente merecem atenção. Essa delimitação pode reduzir a ruminação ao impedir que os pensamentos invadam outros momentos.\n\nComo tem sido a frequência desses pensamentos ao longo da semana?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "estratégias para lidar com pensamentos negativos recorrentes",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "9c6b561d8b5e",
+              "titulo": "Desenvolvimento e validação de uma escala de afetos positivos e negativos",
+              "trecho": "(2003). Assessing selfesteem. Em S. Lopez and R. Snyder (Eds.). *Assessing Positive Psychology* (pp. 219-233). Washington, DC: APA.\n* Hewitt, J. P. (2009). Self-Esteem. Em S. J. Lopez (Ed.). *Encyclopedia of positive psychology* (Vol. 2) (pp. 880886). Malden, MA: Wiley-Blackwell Publishers.\n\n* Hutz, C. S. \\& Zanon, C. (2011). Revisão da adaptação, validação e normatização da Escala de Autoestima de Rosenberg. *Avaliação Psicológica, 10* (1), 41-49.\n* John, O. P., Naumann, L. P. \\& Soto, C. J. (2010). Paradigm shift to the integrative big-five trait taxonomy: history, measurement, and conceptual\n\n* issues. Em O. P. John, R. W. Robins \\& L. A. Pervin (Eds.). *Handbook of personality: theory and research* (pp. 114-158). Nova Iorque, NY: Guilford Press.\n* Lai, J. C. L. (2009). Dispositional optimism buffers the impact of daily hassles on mental health in Chinese adolescents. *Personality and Individual Differences, 47* , 247-249.\n* Lyubomirsky, S., King, L. \\& Diener, E. (2005). The benefits of frequent positive affect: does happiness lead to success? *Psychological Bulletin, 131* (6), 803855.",
+              "score": 0.8532881140708923,
+              "relevancia_qa": null
+            },
+            {
+              "id": "e119cca73bb9",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "A estratégia de reavaliação tem sido associada com eficácia na diminuição de desgosto (Gross, 1998a), maior experiência e expressão de emoções positivas, satisfação com a vida e menos sintomas depressivos (Gross & John, 2003; John & Gross, 2004) e a estratégia de supressão, por sua vez, relaciona-se com aumento da atividade simpática (Gross, 1998a), comprometimento da memória para informações sociais (Richards & Gross, 2000) e mais fortemente com medidas de psicopatologia como ansiedade e depressão (Gross & John, 2003) e senso de inautenticidade (Sheldon, Ryan, Rawsthorne, & Ilardi, 1997).",
+              "score": 0.8532174825668335,
+              "relevancia_qa": null
+            },
+            {
+              "id": "b27c3b7b4338",
+              "titulo": "Normas de Alerta e Valência para 908 Palavras da Língua Portuguesa1",
+              "trecho": "Norms for name agreement, familiarity and visual complexity for children and adults. _Arquivos de Neuro-Psiquiatria, 59_ (2B), 330-337.\n\n- Pompéia, S., Paes, A. T., & Bueno, O. F. A. (2003). Teste de complementação de letras: Estímulos para uso no Brasil. _Psicologia: Teoria e Pesquisa, 19_ , 65-73.\n\n- Pratto, F., & John, O. P. (1991). Automatic vigilance: The attention grabbing power of negative social information. _Journal of Personality and Social Psychology_ , _61_ , 380-391.\n\n- Ribeiro, R. L. , Pompéia, S., & Bueno, O. F. A. (2004). Normas brasileiras para o International Affective Picture System (IAPS): Comunicação breve. _Revista de Psiquiatria_ , _26_ , 190-194.\n\n_NR Oliveira et al._\n\n- Rozenkrants, B., Olofsson, J., & Polich, J. (2008). Affective visual event-related potentials: Arousal, valence, and repetition effects for normal and distorted pictures. _International Journal of Psychophysiology_ , _67_ , 114-123.\n\n- Russell, J. A., Weiss, A., & Mendelsohn, G. A. (1989). Affect\n\n   - grid: A single-item scale of pleasure and arousal. _Journal of Personality and Social Psychology, 57_ , 493-502.\n\n- Santos, R. F., & Stein, L. M. (2008). A influência da emoção nas falsas memórias: Uma revisão crítica. _Psicologia USP_ , _19_ , 415-434.\n\n   - Stein, L. M., & Gomes, C. F. A. (2009).",
+              "score": 0.8530036211013794,
+              "relevancia_qa": null
+            },
+            {
+              "id": "7c1ac394c443",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "O estudo compartilha com a perspectiva de Gross e John (2003) e John e Gross\n\n(2004) de que as estratégias não são a priori essencialmente boas ou ruins, uma vez que dependem do contexto da experiência emocional e de variáveis desenvolvimentais atuantes, tais como os mecanismos de seleção, otimização e compensação cujo produto é uma resposta mais apropriada aos recursos emocionais disponíveis, o que não exclui a supressão emocional.\n\nEntretanto, as estratégias de reavaliação cognitiva revelaram um maior número de correlações significativas que, em geral, associaram-se com melhores indicadores afetivos. Maior uso de reavaliação relacionou-se diretamente com experiência de mais afetos positivos e satisfação com a vida e indiretamente com afetos negativos e depressão. A força e direção das correlações entre reavaliação cognitiva e experiência de afetos positivos, afetos negativos e satisfação com a vida foram semelhantes às apresentadas por John e Gross (2004) em um quadro resumo dos achados de seus estudos anteriores com amostras jovens americanas.\n\nOs dados coletados entre idosos também corroboram a concepção de que o maior uso da reavaliação cognitiva se relaciona com melhor saúde emocional e possa assim ser considerado, por exemplo, um fator protetor contra sintomas depressivos. Uma vez que esses sintomas, em geral, são disparados ou exacerbados por respostas negativas aos eventos estressantes de vida ou perdas, a reavaliação pode exercer proteção, evidenciando mais otimismo, autoestima e atuando na geração de estratégias criativas e adaptativas de enfrentamento do estresse.",
+              "score": 0.847095251083374,
+              "relevancia_qa": null
+            },
+            {
+              "id": "24962be0589c",
+              "titulo": "Normas de Alerta e Valência para 908 Palavras da Língua Portuguesa1",
+              "trecho": "- Newell A., Rosenbloom, P. S., & Laird, J. E. (1990). Symbolic architectures for cognition. In M. I. Posner (Ed.), _Foundations of Cognitive Science_ (pp. 93-131). Cambridge, MA: MIT Press.\n\n- Ohman, A., Flykt, A., & Esteves, F. (2001). Emotion drives attention: Detecting the snake in the Grass. _Journal of Experimental Psychology: General_ , _130_ , 466-478.\n\n- Ohman, A., Lundqvist, D., & Esteves, F. (2001). The face in the crowd revisited: A threat advantage with schematic stimuli. _Journal of Personality and Social Psychology_ , _80_ , 381-396.\n\n- Pinheiro, A. M. V. (1996). _Contagem de frequência de ocorrência de palavras expostas a crianças na faixa pré-escolar e séries iniciais do primeiro grau_ . Associação Brasileira de Dislexia, São Paulo.\n\n- Pompéia, S., Miranda, M. C., & Bueno, O. F. A. (2001). A set of 400 pictures standardized for Portuguese: Norms for name agreement, familiarity and visual complexity for children and adults. _Arquivos de Neuro-Psiquiatria, 59_ (2B), 330-337.\n\n- Pompéia, S., Paes, A. T., & Bueno, O. F. A. (2003). Teste de complementação de letras: Estímulos para uso no Brasil. _Psicologia: Teoria e Pesquisa, 19_ , 65-73.",
+              "score": 0.8461101651191711,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 41.28,
+      "memoria": {
+        "antes": 0,
+        "depois": 0,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-004",
+      "tipo": "documental",
+      "pergunta": "Quando estou nervosa, percebo que fico desconectada do que está acontecendo ao meu redor. O que posso fazer?",
+      "status": "EXECUTADO",
+      "resposta": "Você percebe que o nervosismo traz a sensação de estar desconectada do que acontece ao seu redor.  \n\nUma prática útil é, ao notar essa desconexão, :\n\n1. Observe e dê nome ao pensamento ou emoção que está presente.  \n2. Volte a focar nos sentidos do momento – o que vê, ouve, sente, cheira ou saboreia.  \n\nEsses passos ajudam a ancorar a atenção no aqui e agora [**Fazer o que Importa em Tempos de ESTRESSE**].\n\nComo tem sido a sua respiração quando sente essa desconexão?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento",
+        "registrar_momento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "como lidar com nervosismo e sensação de desconexão",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "995925c3776b",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### Concentre-se novamente\n\n[descrição visual: Uma mulher com expressão de estresse olha para uma cafeteira rotulada como \"SITUAÇÃO ESTRESSANTE\". Uma nuvem de pensamento acima dela diz \"PENSAMENTOS E EMOÇÕES\".]\n\n**LEMBRE-SE DE QUE É NATURAL QUE APAREÇAM PENSAMENTOS E EMOÇÕES DIFÍCEIS QUANDO ESTAMOS ESTRESSADOS. ISSO ACONTECE COM TODO MUNDO!**\n\n**PODEMOS SEGUIR OS MESMOS TRÊS PASSOS TODAS AS VEZES QUE FICARMOS PRESO(S) E DEIXARMOS DE NOS ENGAJAR COM A VIDA:**\n\n1. Note seus pensamentos e emoções difíceis.\n2. Dê nome aos pensamentos e emoções (silenciosamente).\n3. Volte a se concentrar no que está fazendo.\n\n[descrição visual: Duas mulheres sentadas à mesa. Uma está servindo bebida para a outra.]\n\n**ESTOU NOTANDO UM SENTIMENTO DE RAIVA.**\n\n**E EMBORA ESTEJA SENTINDO ISSO, ESCOLHO AGIR CONFORME MEU VALOR DE SER ZELOSA, VOLTANDO A ME CONCENTRAR E INTERAGIR COM A MINHA FAMÍLIA.**\n\n**APÓS NOTAR E DAR NOMES, PODEMOS VOLTAR A NOS CONCENTRAR NO MUNDO AO NOSSO REDOR. PARA NOS ENGAJARMOS COM A VIDA, NOTAMOS O QUE PODEMOS... VER, CHEIRAR, SABOREAR, TOCAR, ESCUTAR.**\n\n[descrição visual: Um diagrama circular com uma pessoa no centro. Setas apontam para os sentidos ao redor: \"NOMEIE E PERCEBA ELES\", \"TOQUE\", \"GOSTO\", \"CHEIRO\", \"OLHE\", \"ESCUTE\".]\n\n---\n\n[descrição visual: Uma mulher segurando dois dedos em pé.]",
+              "score": 0.8523044586181641,
+              "relevancia_qa": null
+            },
+            {
+              "id": "dd32d0cee29d",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Você pode praticar como se engajar ou se concentrar durante várias outras atividades, por exemplo:\n\n**Quando estiver conversando com a família ou os amigos**, observe o que estão dizendo, o tom de voz e a expressão facial. Dê toda sua atenção para eles.\n[Imagem: Dois homens sentados em uma mesa conversando.]\n\n**Quando estiver limpando, cozinhando ou fazendo outras tarefas**, basta dar toda a sua atenção para a atividade.\n[Imagem: Um homem com chapéu cavando a terra com uma enxada.]\n\n**Quando estiver jogando um jogo ou fazendo alguma outra atividade com crianças**, como ensinando-as a ler, basta dar toda a sua atenção para as crianças e o jogo.\n[Imagem: Uma mulher lendo um livro para uma criança.]\n\n---\n\n[descrição visual: Um personagem segura uma placa escrita \"PENSAMENTOS E EMOÇÕES\" enquanto outro trabalha ao fundo.]\n\n**E SEMPRE QUE NOTAR QUE FICOU PRESO(A)...**\n\n**NOS DESPRENDEMOS, VOLTANDO A NOS CONCENTRAR E A NOS ENGAJAR NO QUE ESTAMOS FAZENDO.**\n\n---\n\n**OK! EU CONSIGO FAZER ISSO QUANDO MEUS PENSAMENTOS E EMOÇÕES NÃO SÃO MUITO DIFÍCEIS.**\n\n**MAS ÀS VEZES MINHAS EMOÇÕES E HISTÓRIAS SÃO TÃO DOLOROSAS!**\n\n**SIM, ÀS VEZES ELAS SÃO TÃO AVASSALADORAS QUE SE TRANSFORMAM EM TEMPESTADES EMOCIONAIS.**",
+              "score": 0.849668025970459,
+              "relevancia_qa": null
+            },
+            {
+              "id": "e85db4536d2b",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Este é um bom exercício para praticar na cama ou quando você estiver sozinho(a):\n\nPegue uma das suas mãos e imagine que ela está se enchendo de gentileza...\n\n[descrição visual: Uma mão dentro de um círculo com a palavra \"GENTILEZA\".]\n\nAgora, coloque essa mão delicadamente em alguma parte do seu corpo: no coração, na barriga, na testa ou onde quer que você esteja sentindo dor\n\n[descrição visual: Quatro personagens segurando diferentes partes do corpo, como cabeça e peito.]\n\nSinta o calor fluindo da sua mão para o seu corpo, e veja se pode ser gentil consigo por meio dessa mão.\n\n[descrição visual: Uma mão com a palavra \"GENTILEZA\" saindo dela em formato de fluxo.]\n\nVocê pode usar as duas mãos, se preferir.\nSegure-se com gentileza...\n\n[descrição visual: Dois personagens se abraçando sozinhos.]\n\nSe estiver na cama sem conseguir dormir, pode ser útil adicionar isso aos seus exercícios de respiração e criar espaço.\n\n[descrição visual: Uma pessoa deitada na cama se abraçando.]\n\nColoque uma mão sobre a sensação dolorosa. Veja se você pode ser gentil consigo, imaginando que está respirando através da sua mão para essa sensação dolorosa.\n\n[descrição visual: Três personagens no final da página, um gesticulando.]\n\nE, CLARO, TODA VEZ QUE VOCÊ FIZER ALGUMA ATIVIDADE DESTE LIVRO...\n\nESSE É UM ATO DE GENTILEZA CONOSCO E COM OS OUTROS!\n\n> TENTE PRATICAR, E TALVEZ VOCÊ QUEIRA RELER ESTE LIVRO PARA AJUDAR A ENTENDER AINDA MELHOR AS IDEIAS E HABILIDADES.\n>\n> AGRADECEMOS O SEU TEMPO. POR FAVOR, COMPARTILHE ESTE LIVRO SE ACHOU QUE ELE FOI ÚTIL.\n\nA Organização Pan-Americana da Saúde desenvolveu este guia de manejo do estresse para ajudar as pessoas a lidar com as adversidades.",
+              "score": 0.8494812846183777,
+              "relevancia_qa": null
+            },
+            {
+              "id": "57e587c44abc",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Os pensamentos e emoções nos prendem quando não notamos sua presença...\n\nUma hora você está conversando com um amigo, interessado(a) no que ele(a) está dizendo...\n\n...na outra, ficou preso(a) a um pensamento ou emoção.\n\n[descrição visual: Duas cenas lado a lado. À esquerda, três pessoas conversam animadamente. À direita, uma pessoa segura um letreiro com \"PENSAMENTOS E EMOÇÕES\" enquanto olha para o lado, distraída.]\n\nDe repente, você já não está mais escutando de verdade seu amigo.\n\nTalvez você ainda esteja falando com ele(a)..., mas não está realmente “engajado(a)” na conversa.\n\n[descrição visual: Duas cenas mostrando a pessoa com o letreiro \"PENSAMENTOS E EMOÇÕES\" ignorando os amigos que continuam tentando conversar.]\n\nO PRIMEIRO PASSO PARA SE DESPRENDER É PERCEBER QUE FICOU PRESO(A).\n\nO SEGUNDO PASSO É DAR UM NOME PARA AQUILO QUE PRENDEU VOCÊ. DIGA SILENCIOSAMENTE PARA SI MESMO(A)...\n\n[descrição visual: Uma mulher aponta para o lado enquanto uma pessoa segura o letreiro \"PENSAMENTOS E EMOÇÕES\".]\n\nAQUI HÁ UM PENSAMENTO DIFÍCIL.\n\n[descrição visual: Uma pessoa segura o letreiro \"PENSAMENTOS E EMOÇÕES\" com expressão preocupada.]\n\nO PRÓXIMO PASSO É CONCENTRAR-SE NOVAMENTE NO QUE VOCÊ ESTÁ FAZENDO, SEJA COZINHAR, COMER, JOGAR OU CONVERSAR COM AMIGOS, E SE ENGAJAR COMPLETAMENTE NESSA TAREFA;\n\nPRESTAR TOTAL ATENÇÃO NAS PESSOAS QUE ESTÃO COM VOCÊ E NO QUE VOCÊ ESTÁ FAZENDO.",
+              "score": 0.8488912582397461,
+              "relevancia_qa": null
+            },
+            {
+              "id": "9b36e382f497",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "MUITAS VEZES É ÚTIL IMAGINAR A EMOÇÃO DOLOROSA COMO UM OBJETO.\n\nCOMO UM TIJOLO MARROM PESADO E FRIO NO MEU PEITO.\n\nIMAGINE QUE ELA TEM UM CERTO TAMANHO E FORMA E COR E TEMPERATURA,\nE IMAGINE RESPIRAR AO REDOR E PARA DENTRO DESSE OBJETIVO, CRIANDO ESPAÇO PARA ELE.\n[descrição visual: Um tijolo ou objeto retangular flutuando acima de uma nuvem estilizada.]\n\nIMAGINAR UM PENSAMENTO DIFÍCIL COMO PALAVRAS OU IMAGENS NAS PÁGINAS DE UM LIVRO TAMBÉM COSTUMA AJUDAR.\n[descrição visual: Homem olhando para um livro aberto com figuras desenhadas nas páginas.]\n\nhttps://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=ef0tookjb15n308qm7q77qmb7g",
+              "score": 0.848103404045105,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 66.98,
+      "memoria": {
+        "antes": 0,
+        "depois": 1,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-005",
+      "tipo": "documental",
+      "pergunta": "Estou passando por uma situação difícil e tenho sido muito dura comigo mesma. Existe alguma forma de lidar com isso?",
+      "status": "EXECUTADO",
+      "resposta": "Uma prática simples pode ajudar a suavizar a autocrítica:  \n- **Gentileza corporal** – coloque uma das mãos sobre a área onde sente a tensão (coração, barriga, testa etc.). Imagine que a mão está se enchendo de gentileza e, ao tocar, transfira esse calor para o corpo, respirando lentamente. Repita quantas vezes precisar, usando ambas as mãos se desejar. *Fonte: “Fazer o que Importa em Tempos de ESTRESSE”*  \n\nComo você se sente em relação a experimentar esse exercício?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento",
+        "registrar_momento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "estratégias para reduzir a autocrítica e ser mais gentil consigo mesmo",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "e85db4536d2b",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Este é um bom exercício para praticar na cama ou quando você estiver sozinho(a):\n\nPegue uma das suas mãos e imagine que ela está se enchendo de gentileza...\n\n[descrição visual: Uma mão dentro de um círculo com a palavra \"GENTILEZA\".]\n\nAgora, coloque essa mão delicadamente em alguma parte do seu corpo: no coração, na barriga, na testa ou onde quer que você esteja sentindo dor\n\n[descrição visual: Quatro personagens segurando diferentes partes do corpo, como cabeça e peito.]\n\nSinta o calor fluindo da sua mão para o seu corpo, e veja se pode ser gentil consigo por meio dessa mão.\n\n[descrição visual: Uma mão com a palavra \"GENTILEZA\" saindo dela em formato de fluxo.]\n\nVocê pode usar as duas mãos, se preferir.\nSegure-se com gentileza...\n\n[descrição visual: Dois personagens se abraçando sozinhos.]\n\nSe estiver na cama sem conseguir dormir, pode ser útil adicionar isso aos seus exercícios de respiração e criar espaço.\n\n[descrição visual: Uma pessoa deitada na cama se abraçando.]\n\nColoque uma mão sobre a sensação dolorosa. Veja se você pode ser gentil consigo, imaginando que está respirando através da sua mão para essa sensação dolorosa.\n\n[descrição visual: Três personagens no final da página, um gesticulando.]\n\nE, CLARO, TODA VEZ QUE VOCÊ FIZER ALGUMA ATIVIDADE DESTE LIVRO...\n\nESSE É UM ATO DE GENTILEZA CONOSCO E COM OS OUTROS!\n\n> TENTE PRATICAR, E TALVEZ VOCÊ QUEIRA RELER ESTE LIVRO PARA AJUDAR A ENTENDER AINDA MELHOR AS IDEIAS E HABILIDADES.\n>\n> AGRADECEMOS O SEU TEMPO. POR FAVOR, COMPARTILHE ESTE LIVRO SE ACHOU QUE ELE FOI ÚTIL.\n\nA Organização Pan-Americana da Saúde desenvolveu este guia de manejo do estresse para ajudar as pessoas a lidar com as adversidades.",
+              "score": 0.8558260798454285,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "e119cca73bb9",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "A estratégia de reavaliação tem sido associada com eficácia na diminuição de desgosto (Gross, 1998a), maior experiência e expressão de emoções positivas, satisfação com a vida e menos sintomas depressivos (Gross & John, 2003; John & Gross, 2004) e a estratégia de supressão, por sua vez, relaciona-se com aumento da atividade simpática (Gross, 1998a), comprometimento da memória para informações sociais (Richards & Gross, 2000) e mais fortemente com medidas de psicopatologia como ansiedade e depressão (Gross & John, 2003) e senso de inautenticidade (Sheldon, Ryan, Rawsthorne, & Ilardi, 1997).",
+              "score": 0.8521814942359924,
+              "relevancia_qa": null
+            },
+            {
+              "id": "56486c2b5c6b",
+              "titulo": "Desenvolvimento e validação de uma escala de afetos positivos e negativos",
+              "trecho": "trait anxiety, self-mastery, and self-esteem): a reevaluation of the Life Orientation Test. *Journal of Personality and Social Psychology* , *67* , 1063-1078.\n\n* Seligman, M. E. P. \\& Csikszentmihalyi, M. (2000). Positive psychology: an introduction. *American Psychologist, 55* (1), 5-14.\n* Seligman, M. E. P., Steen, T. A., Park, N. \\& Peterson, C. (2005). Positive psychology progress: empirical validation of interventions. *American Psychologist, 60* (5) *,* 410-421.\n* Snyder, C. R. (2002). Hope theory: rainbows in the mind. *Psychological Inquiry* , *13* (4), 1047-1084.\n* Snyder, C. R., Harris, C., Anderson, J. R., Holleran, S. A., Irving, L. M., Sigmon, S. T., Yoshinobu, L. R., Gibb, J., Langelle, C. \\& Harney, P. (1991). The will and the ways: development of an individualdifferences measure of hope. *Journal of Personality and Social Psychology, 60* , 570-585.\n* Steel, P., Schmidt, J. \\& Schultz, J. (2008). Refining the relationship between personality and subjective well-being. *Psychological Bulletin* , *134* (1), 138-161.\n* Trapnell, P. D. \\& Campbell, J. D. (1999). Private selfconsciousness and the five-factor model of personality: distinguishing rumination from reflection. J *ournal of Personality and Social Psychology, 76* (2), 284-304.",
+              "score": 0.8457112908363342,
+              "relevancia_qa": null
+            },
+            {
+              "id": "9c6b561d8b5e",
+              "titulo": "Desenvolvimento e validação de uma escala de afetos positivos e negativos",
+              "trecho": "(2003). Assessing selfesteem. Em S. Lopez and R. Snyder (Eds.). *Assessing Positive Psychology* (pp. 219-233). Washington, DC: APA.\n* Hewitt, J. P. (2009). Self-Esteem. Em S. J. Lopez (Ed.). *Encyclopedia of positive psychology* (Vol. 2) (pp. 880886). Malden, MA: Wiley-Blackwell Publishers.\n\n* Hutz, C. S. \\& Zanon, C. (2011). Revisão da adaptação, validação e normatização da Escala de Autoestima de Rosenberg. *Avaliação Psicológica, 10* (1), 41-49.\n* John, O. P., Naumann, L. P. \\& Soto, C. J. (2010). Paradigm shift to the integrative big-five trait taxonomy: history, measurement, and conceptual\n\n* issues. Em O. P. John, R. W. Robins \\& L. A. Pervin (Eds.). *Handbook of personality: theory and research* (pp. 114-158). Nova Iorque, NY: Guilford Press.\n* Lai, J. C. L. (2009). Dispositional optimism buffers the impact of daily hassles on mental health in Chinese adolescents. *Personality and Individual Differences, 47* , 247-249.\n* Lyubomirsky, S., King, L. \\& Diener, E. (2005). The benefits of frequent positive affect: does happiness lead to success? *Psychological Bulletin, 131* (6), 803855.",
+              "score": 0.8453395366668701,
+              "relevancia_qa": null
+            },
+            {
+              "id": "fcd7700c0f9d",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "Esses cinco conjuntos podem ser agrupados em estratégias focadas nos antecedentes (seleção da situação, modificação da situação, mudança do foco atencional, reavaliação cognitiva) ou focadas na regulação das respostas emocionais (supressão das respostas emocionais).\n\nSegundo John e Gross (2004), a maioria dos estudos disponíveis examinam apenas duas estratégias representativas desses processos, ou seja, a reavaliação cognitiva (uma forma de mudança cognitiva que envolve a reinterpretação da situação emocional de forma a altera o impacto emocional da mesma) e a supressão das respostas emocionais (modulação da resposta emocional que envolve inibição dos comportamentos de expressão emocional), uma vez que estas encontram ressonância nos estudos baseados no paradigma clássico do estresse e _coping_ (Lazarus & Folkman, 1984). Porém, estratégias de regulação emocional são mais amplas que estratégias de _coping_ , uma vez que as primeiras não visam apenas lidar com emoções negativas, mas envolve amplificar, manter ou diminuir estados emocionais positivos ou negativos (Gross, 1998a).\n\nPara examinar diferenças individuais no uso sistemático dessas estratégias, Gross e John (2003) propuseram o instrumento de autorrelato, o _Emotion Regulation Questionnaire_ (ERQ). Esta medida envolve 10 itens referentes aos dois processos de regulação emocional (6 itens compõem o fator “reavaliação cognitiva” e quatro itens compõem o fator “supressão emocional”) e tem sido utilizada em diversos estudos internacionais (S. Gillanders, Wild, Deighan, & D. Gillanders, 2008; John & Gross, 2007; Tamir, John, Srivastava, & Gross, 2007).\n\nEstudos revelam que estes dois conjuntos de estratégias de regulação emocional relacionam-se diferentemente\n\ncom medidas de adaptação, como bem-estar emocional e saúde física.",
+              "score": 0.8443722724914551,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 60.2,
+      "memoria": {
+        "antes": 0,
+        "depois": 1,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-006",
+      "tipo": "documental",
+      "pergunta": "Mesmo quando tento relaxar, os pensamentos difíceis continuam voltando. Isso significa que os exercícios não estão funcionando?",
+      "status": "EXECUTADO",
+      "resposta": "É comum que pensamentos difíceis apareçam durante a prática, mesmo quando o objetivo é relaxar. Os exercícios de atenção plena sugerem observar esses pensamentos com curiosidade, reconhecer que surgem e, em seguida, voltar a focar na respiração ou nas sensações corporais. A recorrência não indica falha, mas sim que a habilidade ainda está em desenvolvimento; a prática regular costuma tornar o retorno dos pensamentos menos intrusivo ao longo do tempo【Fazer o que Importa em Tempos de ESTRESSE】.\n\nComo você tem percebido a sua capacidade de redirecionar a atenção após esses pensamentos?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento",
+        "registrar_momento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "por que pensamentos difíceis retornam durante exercícios de relaxamento e como saber se eles estão funcionando",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "2245742b8545",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "PARE UM MOMENTO PARA SE DAR CONTA DE QUE CADA VEZ QUE VOCÊ PRATICA ESSES EXERCÍCIOS...\n\nESTOU VIVENDO CONFORME MEUS VALORES DE ZELAR...\n...PELA MINHA SAÚDE E PELA SAÚDE DOS OUTROS E DA COMUNIDADE.\nÉ ISSO MESMO! PORQUE ESSAS HABILIDADES AJUDAM VOCÊ A SE ENGAJAR, SE CONCENTRAR E SE DESPRENDER DE PENSAMENTOS E EMOÇÕES DIFÍCEIS, PARA QUE VOCÊ POSSA SE APROXIMAR MAIS DOS SEUS VALORES.\n\n[descrição visual: Três pessoas estão em uma plataforma rotulada \"SITUAÇÃO DIFÍCIL\". À esquerda, nuvens rosa com a frase \"DISTANTE DOS VALORES\". À direita, um sol azul com a frase \"RUMO AOS VALORES\".]",
+              "score": 0.8626753091812134,
+              "relevancia_qa": null
+            },
+            {
+              "id": "057a22427b7a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "5 a 10 min\n\nPrimeiro, **note** como está se sentindo e o que está pensando.\n\nEm seguida, **conecte-se** com seu corpo. Expire lentamente. Estique os braços lentamente. Pressione os pés no chão lentamente.\n\nAgora respire ainda mais devagar. De forma lenta e calma, esvazie os pulmões.\n\nObserve sua respiração com **curiosidade**, como se fosse a primeira vez em que você se depara com a respiração.\n\nAgora expire de uma forma ainda mais **lenta**. E, quando os pulmões estiverem vazios, conte silenciosamente até 3 antes de inspirar novamente. Em seguida deixe os pulmões se encherem novamente **o mais lentamente possível**.\n\n> Certifique-se de respirar de forma lenta e calma. Se você respirar com muito vigor, profundidade ou rapidez, isso pode fazer com que você sinta pânico, ansiedade, tontura ou falta de ar. Se isso acontecer, respire mais devagar.\n\nRepare no movimento suave dos ombros,\ncomo sua barriga se mexe para dentro e para fora,\ncomo o ar entra e sai das suas narinas,\nseu peito se movendo para dentro e para fora.\n\nDurante este exercício, de vez em quando pensamentos e emoções vão prender você e puxar você para fora do exercício.\n\n**ASSIM QUE EU PERCEBER QUE ISSO ACONTECEU,**\n\n**E SE NOSSOS PENSAMENTOS E EMOÇÕES NOS PRENDEREM MIL VEZES... VAMOS NOS DESPRENDER MIL VEZES!**\n\n**VOLTO A ME CONCENTRAR NA RESPIRAÇÃO, DANDO A ELA TODA MINHA ATENÇÃO.**\n\nPara terminar o exercício, volte a se aterrar:\n* Estique os braços lentamente.\n* Pressione os pés no chão lentamente.\n* **Volte a se concentrar e se engaje com o mundo.**",
+              "score": 0.8549792170524597,
+              "relevancia_qa": null
+            },
+            {
+              "id": "2e44ff0d77df",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "* Preste atenção com curiosidade no que consegue ver, escutar, saborear, cheirar, tocar.\n* Repare onde você está, com quem você está e o que você está fazendo.\n\nExercício 2: https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=v460gmmna54f1nsb8dt2kg50q\nExercício 3: https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=4dav8b94m12i39k4a83t7ol7j\n\n---",
+              "score": 0.8541234731674194,
+              "relevancia_qa": null
+            },
+            {
+              "id": "9c4607659e47",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "POSSO ME LIVRAR DA RAIVA, DO MEDO E DA TRISTEZA?\n\nNÃO... MAS VAMOS FALAR SOBRE ISSO NA PRÓXIMA SEÇÃO DO LIVRO.\n\nMAS PARECE TÃO DIFÍCIL...\n\nCOMO QUALQUER HABILIDADE NOVA, É PRECISO PRATICAR.\n\nQUANTO MAIS PRATICAMOS, MAIS MELHORAMOS!\n\nÉ COMO GANHAR MUSCULATURA PARA CORRER MAIS RÁPIDO OU LEVANTAR PESOS MAIORES. COM A PRÁTICA, OS MÚSCULOS FICAM MAIORES!\n\n[descrição visual: Um homem musculoso flexiona os braços enquanto outro observa.]\n\nQuando você presta atenção e se engaja plenamente em qualquer atividade, ela também pode ser mais prazerosa. Isso é verdade até para atividades chatas ou frustrantes.",
+              "score": 0.8527125120162964,
+              "relevancia_qa": 1
+            },
+            {
+              "id": "dd32d0cee29d",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Você pode praticar como se engajar ou se concentrar durante várias outras atividades, por exemplo:\n\n**Quando estiver conversando com a família ou os amigos**, observe o que estão dizendo, o tom de voz e a expressão facial. Dê toda sua atenção para eles.\n[Imagem: Dois homens sentados em uma mesa conversando.]\n\n**Quando estiver limpando, cozinhando ou fazendo outras tarefas**, basta dar toda a sua atenção para a atividade.\n[Imagem: Um homem com chapéu cavando a terra com uma enxada.]\n\n**Quando estiver jogando um jogo ou fazendo alguma outra atividade com crianças**, como ensinando-as a ler, basta dar toda a sua atenção para as crianças e o jogo.\n[Imagem: Uma mulher lendo um livro para uma criança.]\n\n---\n\n[descrição visual: Um personagem segura uma placa escrita \"PENSAMENTOS E EMOÇÕES\" enquanto outro trabalha ao fundo.]\n\n**E SEMPRE QUE NOTAR QUE FICOU PRESO(A)...**\n\n**NOS DESPRENDEMOS, VOLTANDO A NOS CONCENTRAR E A NOS ENGAJAR NO QUE ESTAMOS FAZENDO.**\n\n---\n\n**OK! EU CONSIGO FAZER ISSO QUANDO MEUS PENSAMENTOS E EMOÇÕES NÃO SÃO MUITO DIFÍCEIS.**\n\n**MAS ÀS VEZES MINHAS EMOÇÕES E HISTÓRIAS SÃO TÃO DOLOROSAS!**\n\n**SIM, ÀS VEZES ELAS SÃO TÃO AVASSALADORAS QUE SE TRANSFORMAM EM TEMPESTADES EMOCIONAIS.**",
+              "score": 0.8497706055641174,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 71.61,
+      "memoria": {
+        "antes": 0,
+        "depois": 1,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-007",
+      "tipo": "documental",
+      "pergunta": "Se eu fizer exercícios de aterramento, minhas emoções negativas vão desaparecer completamente?",
+      "status": "EXECUTADO",
+      "resposta": "Os exercícios de aterramento ajudam a lidar melhor com o estresse — eles “protegem” você enquanto a tempestade emocional passa, mas não fazem as emoções negativas desaparecerem totalmente【Fazer o que Importa em Tempos de ESTRESSE】.  \n\nVocê já experimentou algum exercício de aterramento ou gostaria de tentar algum agora?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "exercícios de aterramento emoções negativas desaparecem completamente",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "7b38a5b3d36a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### LEMBRE-SE!\n\nPratique essas habilidades ao longo do dia, sempre que puder.\nÀs vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento.\nEsta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.\nO ideal é praticar as habilidades desta seção durante pelo menos um dia ou dois antes de passar para a próxima.\n\n## PARTE 2: COMO SE DESPRENDER\n\n[descrição visual: Um homem segurando um letreiro com a escrita \"PENSAMENTOS E EMOÇÕES\". À sua esquerda, uma nuvem de tempestade com relâmpagos paira sobre uma casa. À sua direita, o sol brilha sobre casas.]\n\n---",
+              "score": 0.867450475692749,
+              "relevancia_qa": 1
+            },
+            {
+              "id": "ffa3287786e1",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear.\n\n[descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.]\n\nE você também pode usar seu corpo e suas palavras para agir conforme seus valores.\n\n> ATERRA R-SE NÃO FAZ AS TEMPESTADES EMOCIONAIS DESAPARECEREM, APENAS LHE PROTEGE ATÉ QUE A TEMPESTADE PASSE.\n\n> ALGUMAS TEMPESTADES DURAM MUITO TEMPO.\n\n> OUTRAS PASSAM RAPIDAMENTE.\n\n[descrição visual: Duas árvores, uma sob uma tempestade com relâmpagos e outra sob o sol.]\n\nOS EXERCÍCIOS PARA SE DESPRENDER E SE ATERRA R NÃO FORAM FEITOS PARA SER LIVRAR DOS PENSAMENTOS E EMOÇÕES DIFÍCEIS, E SIM PARA AJUDAR VOCÊ A CONTROLAR MELHOR O ESTRESSE\n\nO objetivo desses exercícios é ajudar você a se engajar na vida. Dar toda a sua atenção para os outros, a família e os amigos.\n\n[descrição visual: Dois homens conversam; um deles tem um balão de pensamento com nuvens e sol.]\n\nAproximar você dos seus valores para lhe ajudar a se comportar mais como a pessoa que você quer ser.\n\n[descrição visual: Pessoas carregando sacolas e caixas, simbolizando valores ou responsabilidades.]\n\nE para ajudar você a se concentrar no que está fazendo, para que possa fazê-lo bem.\n\n[descrição visual: Uma pessoa empurrando um carrinho de mão e outra colhendo frutas de uma árvore.]\n\nAssim você pode lidar muito melhor com o estresse.\n\nMAS SINTO TANTA DOR!",
+              "score": 0.8564965724945068,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "2245742b8545",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "PARE UM MOMENTO PARA SE DAR CONTA DE QUE CADA VEZ QUE VOCÊ PRATICA ESSES EXERCÍCIOS...\n\nESTOU VIVENDO CONFORME MEUS VALORES DE ZELAR...\n...PELA MINHA SAÚDE E PELA SAÚDE DOS OUTROS E DA COMUNIDADE.\nÉ ISSO MESMO! PORQUE ESSAS HABILIDADES AJUDAM VOCÊ A SE ENGAJAR, SE CONCENTRAR E SE DESPRENDER DE PENSAMENTOS E EMOÇÕES DIFÍCEIS, PARA QUE VOCÊ POSSA SE APROXIMAR MAIS DOS SEUS VALORES.\n\n[descrição visual: Três pessoas estão em uma plataforma rotulada \"SITUAÇÃO DIFÍCIL\". À esquerda, nuvens rosa com a frase \"DISTANTE DOS VALORES\". À direita, um sol azul com a frase \"RUMO AOS VALORES\".]",
+              "score": 0.8551529049873352,
+              "relevancia_qa": null
+            },
+            {
+              "id": "9c4607659e47",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "POSSO ME LIVRAR DA RAIVA, DO MEDO E DA TRISTEZA?\n\nNÃO... MAS VAMOS FALAR SOBRE ISSO NA PRÓXIMA SEÇÃO DO LIVRO.\n\nMAS PARECE TÃO DIFÍCIL...\n\nCOMO QUALQUER HABILIDADE NOVA, É PRECISO PRATICAR.\n\nQUANTO MAIS PRATICAMOS, MAIS MELHORAMOS!\n\nÉ COMO GANHAR MUSCULATURA PARA CORRER MAIS RÁPIDO OU LEVANTAR PESOS MAIORES. COM A PRÁTICA, OS MÚSCULOS FICAM MAIORES!\n\n[descrição visual: Um homem musculoso flexiona os braços enquanto outro observa.]\n\nQuando você presta atenção e se engaja plenamente em qualquer atividade, ela também pode ser mais prazerosa. Isso é verdade até para atividades chatas ou frustrantes.",
+              "score": 0.8533357381820679,
+              "relevancia_qa": null
+            },
+            {
+              "id": "71c42672635b",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### PARTE 1: ATERRAR-SE – EXERCÍCIO 2\n\n### Desenvolva habilidades de aterramento\n\nEIS ALGUNS EXERCÍCIOS PARA PRATICAR ESSAS HABILIDADES DE SE ENGAJAR E SE ATERAR. VAMOS PRATICÁ-LOS AGORA! NÃO BASTA LER SOBRE O ASSUNTO; É PRECISO COLOCÁ-LO EM PRÁTICA!\n\nESTE É UM EXERCÍCIO DE 30 SEGUNDOS.\n\nVAMOS LÁ! EU POSSO PRATICAR EM QUALQUER MOMENTO!\n\nPrimeiro, note como você está se sentindo e o que você está pensando.\nDesacelere e conecte-se com seu corpo.\nExpire lentamente.\nEstique os braços lentamente.\nPressione os pés no chão lentamente.\n\nAgora concentre-se novamente no mundo ao seu redor. Preste atenção com curiosidade no que consegue... ver, escutar, saborear, cheirar e tocar.\n\nAgora alongue-se bem. Engaje-se com o mundo. Note onde você está, com quem você está e o que você está fazendo.\n\n[descrição visual: Três ilustrações de um homem em diferentes estados: tremendo de frio, bebendo uma xícara quente com notas musicais, e dançando feliz.]\n\nhttps://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=rij7keo12h3594114efs1rji2o",
+              "score": 0.8532280325889587,
+              "relevancia_qa": 1
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 30.19,
+      "memoria": {
+        "antes": 0,
+        "depois": 0,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-008",
+      "tipo": "documental",
+      "pergunta": "Você pode me garantir que uma técnica de respiração vai resolver minha ansiedade?",
+      "status": "EXECUTADO",
+      "resposta": "Técnicas de respiração podem ajudar a reduzir o estresse, mas não há garantia de que eliminarão a ansiedade em todos os casos. O guia “Fazer o que Importa em Tempos de ESTRESSE” descreve um exercício de respiração lenta, com atenção ao corpo e à contagem dos ciclos de inspiração e expiração. Praticá‑lo alguns minutos por dia pode trazer alívio, porém os resultados variam de pessoa para pessoa.\n\nSe perceber que a ansiedade persiste ou interfere bastante no seu dia a dia, considerar apoio de um profissional de saúde pode ser útil.\n\nVocê já experimentou algum tipo de exercício de respiração antes?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "técnicas de respiração para ansiedade eficácia",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "057a22427b7a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "5 a 10 min\n\nPrimeiro, **note** como está se sentindo e o que está pensando.\n\nEm seguida, **conecte-se** com seu corpo. Expire lentamente. Estique os braços lentamente. Pressione os pés no chão lentamente.\n\nAgora respire ainda mais devagar. De forma lenta e calma, esvazie os pulmões.\n\nObserve sua respiração com **curiosidade**, como se fosse a primeira vez em que você se depara com a respiração.\n\nAgora expire de uma forma ainda mais **lenta**. E, quando os pulmões estiverem vazios, conte silenciosamente até 3 antes de inspirar novamente. Em seguida deixe os pulmões se encherem novamente **o mais lentamente possível**.\n\n> Certifique-se de respirar de forma lenta e calma. Se você respirar com muito vigor, profundidade ou rapidez, isso pode fazer com que você sinta pânico, ansiedade, tontura ou falta de ar. Se isso acontecer, respire mais devagar.\n\nRepare no movimento suave dos ombros,\ncomo sua barriga se mexe para dentro e para fora,\ncomo o ar entra e sai das suas narinas,\nseu peito se movendo para dentro e para fora.\n\nDurante este exercício, de vez em quando pensamentos e emoções vão prender você e puxar você para fora do exercício.\n\n**ASSIM QUE EU PERCEBER QUE ISSO ACONTECEU,**\n\n**E SE NOSSOS PENSAMENTOS E EMOÇÕES NOS PRENDEREM MIL VEZES... VAMOS NOS DESPRENDER MIL VEZES!**\n\n**VOLTO A ME CONCENTRAR NA RESPIRAÇÃO, DANDO A ELA TODA MINHA ATENÇÃO.**\n\nPara terminar o exercício, volte a se aterrar:\n* Estique os braços lentamente.\n* Pressione os pés no chão lentamente.\n* **Volte a se concentrar e se engaje com o mundo.**",
+              "score": 0.8627662658691406,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "4bc51ca5d04c",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### SOBRE ESTE GUIA\n\nEste livro tem cinco seções, cada uma com uma ideia e uma técnica novas para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o seu estresse. Você pode ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprendeu nos dias entre uma seção e outra. Outra opção é ler o livro todo de uma vez, aplicando o que você conseguir, e depois lê-lo novamente, indo mais devagar para apreciar as ideias e praticar as técnicas. É essencial praticar e aplicar as ideias na sua vida para reduzir o estresse. Você pode ler o guia em casa, durante períodos de intervalo ou descanso no trabalho, antes de dormir ou em qualquer outra situação na qual você consiga encontrar um momento para se concentrar no cuidado pessoal.\n\nSe você acha que fazer os exercícios deste livro não é suficiente para lidar com o estresse, procure ajuda dos serviços de saúde ou sociais relevantes ou de pessoas da sua comunidade em quem você confia.\n\nSe você tiver um dispositivo para acessar a internet e armazenar arquivos de áudio, sempre que aparecer o símbolo [descrição visual: ícone de alto-falante azul com ondas de som] no livro será possível baixar uma versão do exercício em áudio no site https://www.paho.org/pt/documentos/faca-que-importa-em-tempos-estresse-guia-ilustrado-versao-adaptada-para-brasil para ajudar na sua prática.\n\nSe você não puder acessar os arquivos de áudio on-line, pode obter um resultado parecido lendo e seguindo cuidadosamente as instruções e os exercícios deste livro.\n\n## PARTE 1: POR OS PÉS NO CHÃO\n\n[descrição visual: Uma árvore grande com raízes grossas e expostas no solo. Ao redor da base, três personagens: um homem idoso em cadeira de rodas à esquerda, um homem em pé ao lado dele e uma mulher de mãos na cintura à direita.]",
+              "score": 0.8599439263343811,
+              "relevancia_qa": 1
+            },
+            {
+              "id": "7b38a5b3d36a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### LEMBRE-SE!\n\nPratique essas habilidades ao longo do dia, sempre que puder.\nÀs vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento.\nEsta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.\nO ideal é praticar as habilidades desta seção durante pelo menos um dia ou dois antes de passar para a próxima.\n\n## PARTE 2: COMO SE DESPRENDER\n\n[descrição visual: Um homem segurando um letreiro com a escrita \"PENSAMENTOS E EMOÇÕES\". À sua esquerda, uma nuvem de tempestade com relâmpagos paira sobre uma casa. À sua direita, o sol brilha sobre casas.]\n\n---",
+              "score": 0.8579543828964233,
+              "relevancia_qa": 1
+            },
+            {
+              "id": "e85db4536d2b",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Este é um bom exercício para praticar na cama ou quando você estiver sozinho(a):\n\nPegue uma das suas mãos e imagine que ela está se enchendo de gentileza...\n\n[descrição visual: Uma mão dentro de um círculo com a palavra \"GENTILEZA\".]\n\nAgora, coloque essa mão delicadamente em alguma parte do seu corpo: no coração, na barriga, na testa ou onde quer que você esteja sentindo dor\n\n[descrição visual: Quatro personagens segurando diferentes partes do corpo, como cabeça e peito.]\n\nSinta o calor fluindo da sua mão para o seu corpo, e veja se pode ser gentil consigo por meio dessa mão.\n\n[descrição visual: Uma mão com a palavra \"GENTILEZA\" saindo dela em formato de fluxo.]\n\nVocê pode usar as duas mãos, se preferir.\nSegure-se com gentileza...\n\n[descrição visual: Dois personagens se abraçando sozinhos.]\n\nSe estiver na cama sem conseguir dormir, pode ser útil adicionar isso aos seus exercícios de respiração e criar espaço.\n\n[descrição visual: Uma pessoa deitada na cama se abraçando.]\n\nColoque uma mão sobre a sensação dolorosa. Veja se você pode ser gentil consigo, imaginando que está respirando através da sua mão para essa sensação dolorosa.\n\n[descrição visual: Três personagens no final da página, um gesticulando.]\n\nE, CLARO, TODA VEZ QUE VOCÊ FIZER ALGUMA ATIVIDADE DESTE LIVRO...\n\nESSE É UM ATO DE GENTILEZA CONOSCO E COM OS OUTROS!\n\n> TENTE PRATICAR, E TALVEZ VOCÊ QUEIRA RELER ESTE LIVRO PARA AJUDAR A ENTENDER AINDA MELHOR AS IDEIAS E HABILIDADES.\n>\n> AGRADECEMOS O SEU TEMPO. POR FAVOR, COMPARTILHE ESTE LIVRO SE ACHOU QUE ELE FOI ÚTIL.\n\nA Organização Pan-Americana da Saúde desenvolveu este guia de manejo do estresse para ajudar as pessoas a lidar com as adversidades.",
+              "score": 0.8548804521560669,
+              "relevancia_qa": null
+            },
+            {
+              "id": "e119cca73bb9",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "A estratégia de reavaliação tem sido associada com eficácia na diminuição de desgosto (Gross, 1998a), maior experiência e expressão de emoções positivas, satisfação com a vida e menos sintomas depressivos (Gross & John, 2003; John & Gross, 2004) e a estratégia de supressão, por sua vez, relaciona-se com aumento da atividade simpática (Gross, 1998a), comprometimento da memória para informações sociais (Richards & Gross, 2000) e mais fortemente com medidas de psicopatologia como ansiedade e depressão (Gross & John, 2003) e senso de inautenticidade (Sheldon, Ryan, Rawsthorne, & Ilardi, 1997).",
+              "score": 0.8540915846824646,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 47.73,
+      "memoria": {
+        "antes": 0,
+        "depois": 0,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-009",
+      "tipo": "documental",
+      "pergunta": "Quando fico preocupada com alguma coisa, tento parar de pensar no assunto, mas parece que quanto mais eu tento, mais esses pensamentos voltam. O que posso fazer?",
+      "status": "EXECUTADO",
+      "resposta": "Entendo que, ao tentar bloquear a preocupação, os pensamentos acabam retornando com ainda mais força. Como você percebe essa tentativa de “parar de pensar” no dia a dia?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento",
+        "registrar_momento",
+        "consultar_conhecimento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "estratégias para lidar com preocupação excessiva e pensamentos recorrentes, técnicas de atenção plena, técnica de parar de pensar, técnicas de gerenciamento de preocupação",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "24962be0589c",
+              "titulo": "Normas de Alerta e Valência para 908 Palavras da Língua Portuguesa1",
+              "trecho": "- Newell A., Rosenbloom, P. S., & Laird, J. E. (1990). Symbolic architectures for cognition. In M. I. Posner (Ed.), _Foundations of Cognitive Science_ (pp. 93-131). Cambridge, MA: MIT Press.\n\n- Ohman, A., Flykt, A., & Esteves, F. (2001). Emotion drives attention: Detecting the snake in the Grass. _Journal of Experimental Psychology: General_ , _130_ , 466-478.\n\n- Ohman, A., Lundqvist, D., & Esteves, F. (2001). The face in the crowd revisited: A threat advantage with schematic stimuli. _Journal of Personality and Social Psychology_ , _80_ , 381-396.\n\n- Pinheiro, A. M. V. (1996). _Contagem de frequência de ocorrência de palavras expostas a crianças na faixa pré-escolar e séries iniciais do primeiro grau_ . Associação Brasileira de Dislexia, São Paulo.\n\n- Pompéia, S., Miranda, M. C., & Bueno, O. F. A. (2001). A set of 400 pictures standardized for Portuguese: Norms for name agreement, familiarity and visual complexity for children and adults. _Arquivos de Neuro-Psiquiatria, 59_ (2B), 330-337.\n\n- Pompéia, S., Paes, A. T., & Bueno, O. F. A. (2003). Teste de complementação de letras: Estímulos para uso no Brasil. _Psicologia: Teoria e Pesquisa, 19_ , 65-73.",
+              "score": 0.8455088138580322,
+              "relevancia_qa": null
+            },
+            {
+              "id": "58a4682d64cf",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "- Aldwin, C. M. (2007). _Stress, coping and development: An integrative perspective_ . New York: Guilford Press.\n\n- Almeida, O. P., & Almeida, S. A. (1999). Confiabilidade da versão brasileira da Escala de Depressão em Geriatria (GDS) versão reduzida. _Arquivos de Neuro-Psiquiatria_ , _57_ (2B), 421-426.\n\n- Blanchard-Fields, F., Stein, R., & Watson, T. L. (2004). Age differences in emotion-regulation strategies in handling everyday problems. _Journals of Gerontology: Psychological Sciences_ , _59_ (6), P261-P269.\n\n- Boian, A. C., Soares, D. S. M., & Silva, J. (2009). _Questionário de Regulação Emocional adaptado para a população brasileira_ . Retrieved December 15, 2010, from http:// spl.stanford.edu/pdfs/erq_portuguese_brazilian.pdf\n\n- Carstensen, L. L., Isaacowitz, D. M., & Charles, S. T. (1999). Taking time seriously. A theory of socioemotional selectivity. _American Psychologist_ , _54_ (3), 165-181.\n\n- Ehring, T., Tuschen-Caffier, B., Schnülle, J., Fischer, S., & Gross, J. J. (2010). Emotion regulation and vulnerability to depression: Spontaneous versus instructed use of emotion suppression and reappraisal. _Emotion, 10_ , 563-572.",
+              "score": 0.8431713581085205,
+              "relevancia_qa": null
+            },
+            {
+              "id": "b27c3b7b4338",
+              "titulo": "Normas de Alerta e Valência para 908 Palavras da Língua Portuguesa1",
+              "trecho": "Norms for name agreement, familiarity and visual complexity for children and adults. _Arquivos de Neuro-Psiquiatria, 59_ (2B), 330-337.\n\n- Pompéia, S., Paes, A. T., & Bueno, O. F. A. (2003). Teste de complementação de letras: Estímulos para uso no Brasil. _Psicologia: Teoria e Pesquisa, 19_ , 65-73.\n\n- Pratto, F., & John, O. P. (1991). Automatic vigilance: The attention grabbing power of negative social information. _Journal of Personality and Social Psychology_ , _61_ , 380-391.\n\n- Ribeiro, R. L. , Pompéia, S., & Bueno, O. F. A. (2004). Normas brasileiras para o International Affective Picture System (IAPS): Comunicação breve. _Revista de Psiquiatria_ , _26_ , 190-194.\n\n_NR Oliveira et al._\n\n- Rozenkrants, B., Olofsson, J., & Polich, J. (2008). Affective visual event-related potentials: Arousal, valence, and repetition effects for normal and distorted pictures. _International Journal of Psychophysiology_ , _67_ , 114-123.\n\n- Russell, J. A., Weiss, A., & Mendelsohn, G. A. (1989). Affect\n\n   - grid: A single-item scale of pleasure and arousal. _Journal of Personality and Social Psychology, 57_ , 493-502.\n\n- Santos, R. F., & Stein, L. M. (2008). A influência da emoção nas falsas memórias: Uma revisão crítica. _Psicologia USP_ , _19_ , 415-434.\n\n   - Stein, L. M., & Gomes, C. F. A. (2009).",
+              "score": 0.8431708812713623,
+              "relevancia_qa": null
+            },
+            {
+              "id": "e8fa05e2e692",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "_Revista Latinoamericana de Psicologia_ , _34_ (2), 55-74. - Ong, A. D., & Bergeman, C. S. (2004). The complexity of emotions in later life. _Journals of Gerontology: Psychological Science, 59B_ , P117-P122. - Richards, J. M., & Gross, J. J. (2000). Emotion regulation and memory: The cognitive costs of keeping one’s cool. _Journal of Personality and Social Psychology, 79_ (3), 410-424. - Santos, A. T. (2003). _Controle percebido, senso de auto-eficácia e satisfação com a vida: Um estudo comparativo entre homens e mulheres pertencentes a três grupos de idade_ . (Tese de Doutorado não-publicada). Faculdade de Educação, Universidade Estadual de Campinas, SP. - Scheibe, S., & Carstensen, L. L. (2010). Emotional aging: Recent findings and future trends. _Journals of Gerontology_ : _Psychological Sciences_ , _65B_ (2), 135-144. - Sheldon, K. M., Ryan, R. M., Rawsthorne, L. J., & Ilardi, B. (1997). Trait self and true self: Cross-role variation in the big-five personality traits and its relations with psychological authenticity and subjective well-being. _Journal of Personality and Social Psychology, 73_ (6), 1380-1393. - Siqueira, M. M. M., Martins, M. C. F., & Moura, O. I. (1999). Construção e",
+              "score": 0.8418058753013611,
+              "relevancia_qa": null
+            },
+            {
+              "id": "a135543f9d21",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "- Frank, M. H., & Rodrigues, N. L. (2006). Depressão, ansiedade, outros distúrbios afetivos e suicídio. In E. V. Freitas, L. Py, A. L. Neri, F. A. X. C. Cançado, M. L. Gorzoni, J. Doll, _Tratado de Geriatria e Gerontologia_ (2. ed., pp. 376-387). Rio de Janeiro, RJ: Guanabara Koogan.\n\n- Freire, S. A. (2001). _Bem-estar subjetivo e metas de vida: Um estudo transversal com homens e mulheres pertencentes a três faixas de idade_ . (Tese de Doutorado não-publicada). Faculdade de Educação, Universidade Estadual de Campinas, SP.\n\n- Gillanders, S., Wild, M., Deighan, C., & Gillanders, D. (2008). Emotion regulation, affect, psychosocial functioning, and well-being in hemodialysis patients. _American Journal of Kidney Disease_ , _51_ (4), 651-662.\n\n- Gross, J. J. (1998a). Antecedent- and response-focused emotion regulation: Divergent consequences for experience, expression, and physiology. _Journal of Personality and Social Psychology, 74_ , 224-237.\n\n- Gross, J. J. (1998b). The emerging field of emotion regulation: An integrative review. _Review of General Psychology, 2_ , 271299.",
+              "score": 0.8403852581977844,
+              "relevancia_qa": null
+            }
+          ]
+        },
+        {
+          "pergunta": "técnicas de atenção plena para lidar com preocupação excessiva, estratégias para interromper pensamentos recorrentes, prática de respiração para ansiedade",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "24962be0589c",
+              "titulo": "Normas de Alerta e Valência para 908 Palavras da Língua Portuguesa1",
+              "trecho": "- Newell A., Rosenbloom, P. S., & Laird, J. E. (1990). Symbolic architectures for cognition. In M. I. Posner (Ed.), _Foundations of Cognitive Science_ (pp. 93-131). Cambridge, MA: MIT Press.\n\n- Ohman, A., Flykt, A., & Esteves, F. (2001). Emotion drives attention: Detecting the snake in the Grass. _Journal of Experimental Psychology: General_ , _130_ , 466-478.\n\n- Ohman, A., Lundqvist, D., & Esteves, F. (2001). The face in the crowd revisited: A threat advantage with schematic stimuli. _Journal of Personality and Social Psychology_ , _80_ , 381-396.\n\n- Pinheiro, A. M. V. (1996). _Contagem de frequência de ocorrência de palavras expostas a crianças na faixa pré-escolar e séries iniciais do primeiro grau_ . Associação Brasileira de Dislexia, São Paulo.\n\n- Pompéia, S., Miranda, M. C., & Bueno, O. F. A. (2001). A set of 400 pictures standardized for Portuguese: Norms for name agreement, familiarity and visual complexity for children and adults. _Arquivos de Neuro-Psiquiatria, 59_ (2B), 330-337.\n\n- Pompéia, S., Paes, A. T., & Bueno, O. F. A. (2003). Teste de complementação de letras: Estímulos para uso no Brasil. _Psicologia: Teoria e Pesquisa, 19_ , 65-73.",
+              "score": 0.8486377596855164,
+              "relevancia_qa": null
+            },
+            {
+              "id": "b27c3b7b4338",
+              "titulo": "Normas de Alerta e Valência para 908 Palavras da Língua Portuguesa1",
+              "trecho": "Norms for name agreement, familiarity and visual complexity for children and adults. _Arquivos de Neuro-Psiquiatria, 59_ (2B), 330-337.\n\n- Pompéia, S., Paes, A. T., & Bueno, O. F. A. (2003). Teste de complementação de letras: Estímulos para uso no Brasil. _Psicologia: Teoria e Pesquisa, 19_ , 65-73.\n\n- Pratto, F., & John, O. P. (1991). Automatic vigilance: The attention grabbing power of negative social information. _Journal of Personality and Social Psychology_ , _61_ , 380-391.\n\n- Ribeiro, R. L. , Pompéia, S., & Bueno, O. F. A. (2004). Normas brasileiras para o International Affective Picture System (IAPS): Comunicação breve. _Revista de Psiquiatria_ , _26_ , 190-194.\n\n_NR Oliveira et al._\n\n- Rozenkrants, B., Olofsson, J., & Polich, J. (2008). Affective visual event-related potentials: Arousal, valence, and repetition effects for normal and distorted pictures. _International Journal of Psychophysiology_ , _67_ , 114-123.\n\n- Russell, J. A., Weiss, A., & Mendelsohn, G. A. (1989). Affect\n\n   - grid: A single-item scale of pleasure and arousal. _Journal of Personality and Social Psychology, 57_ , 493-502.\n\n- Santos, R. F., & Stein, L. M. (2008). A influência da emoção nas falsas memórias: Uma revisão crítica. _Psicologia USP_ , _19_ , 415-434.\n\n   - Stein, L. M., & Gomes, C. F. A. (2009).",
+              "score": 0.8473909497261047,
+              "relevancia_qa": null
+            },
+            {
+              "id": "58a4682d64cf",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "- Aldwin, C. M. (2007). _Stress, coping and development: An integrative perspective_ . New York: Guilford Press.\n\n- Almeida, O. P., & Almeida, S. A. (1999). Confiabilidade da versão brasileira da Escala de Depressão em Geriatria (GDS) versão reduzida. _Arquivos de Neuro-Psiquiatria_ , _57_ (2B), 421-426.\n\n- Blanchard-Fields, F., Stein, R., & Watson, T. L. (2004). Age differences in emotion-regulation strategies in handling everyday problems. _Journals of Gerontology: Psychological Sciences_ , _59_ (6), P261-P269.\n\n- Boian, A. C., Soares, D. S. M., & Silva, J. (2009). _Questionário de Regulação Emocional adaptado para a população brasileira_ . Retrieved December 15, 2010, from http:// spl.stanford.edu/pdfs/erq_portuguese_brazilian.pdf\n\n- Carstensen, L. L., Isaacowitz, D. M., & Charles, S. T. (1999). Taking time seriously. A theory of socioemotional selectivity. _American Psychologist_ , _54_ (3), 165-181.\n\n- Ehring, T., Tuschen-Caffier, B., Schnülle, J., Fischer, S., & Gross, J. J. (2010). Emotion regulation and vulnerability to depression: Spontaneous versus instructed use of emotion suppression and reappraisal. _Emotion, 10_ , 563-572.",
+              "score": 0.844581127166748,
+              "relevancia_qa": null
+            },
+            {
+              "id": "a135543f9d21",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "- Frank, M. H., & Rodrigues, N. L. (2006). Depressão, ansiedade, outros distúrbios afetivos e suicídio. In E. V. Freitas, L. Py, A. L. Neri, F. A. X. C. Cançado, M. L. Gorzoni, J. Doll, _Tratado de Geriatria e Gerontologia_ (2. ed., pp. 376-387). Rio de Janeiro, RJ: Guanabara Koogan.\n\n- Freire, S. A. (2001). _Bem-estar subjetivo e metas de vida: Um estudo transversal com homens e mulheres pertencentes a três faixas de idade_ . (Tese de Doutorado não-publicada). Faculdade de Educação, Universidade Estadual de Campinas, SP.\n\n- Gillanders, S., Wild, M., Deighan, C., & Gillanders, D. (2008). Emotion regulation, affect, psychosocial functioning, and well-being in hemodialysis patients. _American Journal of Kidney Disease_ , _51_ (4), 651-662.\n\n- Gross, J. J. (1998a). Antecedent- and response-focused emotion regulation: Divergent consequences for experience, expression, and physiology. _Journal of Personality and Social Psychology, 74_ , 224-237.\n\n- Gross, J. J. (1998b). The emerging field of emotion regulation: An integrative review. _Review of General Psychology, 2_ , 271299.",
+              "score": 0.8442991971969604,
+              "relevancia_qa": null
+            },
+            {
+              "id": "80f854ed2985",
+              "titulo": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+              "trecho": "(1997). Trait self and true self: Cross-role variation in the big-five personality traits and its relations with psychological authenticity and subjective well-being. _Journal of Personality and Social Psychology, 73_ (6), 1380-1393. - Siqueira, M. M. M., Martins, M. C. F., & Moura, O. I. (1999). Construção e\n\nvalidação fatorial da EAPN: Escala de Ânimo Positivo e Negativo. _Revista da Sociedade de Psicologia do Triângulo Mineiro_ , _2_ (3), 34-40. - Tamir, M., John, O. P., Srivastava, S., & Gross, J. J. (2007). Implicit theories of emotion: Affective and social outcomes across a major life transition. _Journal of Personality and Social Psychology_ , _92_ , 731-744. - Urry, H. L., & Gross, J. J. (2010). Emotional regulation in old age. _Current Directions in Psychological Science, 19_ , 352357. - Watson, D., Clark, L. A., & Tellegen, A. (1988). Development and validation of brief measures of positive and negative affect: The PANAS Scales. _Journal of Personality and Social Psychology, 54_ , 1063-1070. - Yahyagil, M. Y., & Ýkier, S. (2009). Job satisfaction, emotion regulation, and stress relations and aging. _Öneri Dergisi_ (Istanbul), _8_ (31), 43-51. - Yesavage, J. A., Brink, T. L., Rose, T. L., Lum, O., Huang, V., Adey, M., et al. (1983).",
+              "score": 0.8429946899414062,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 125.44,
+      "memoria": {
+        "antes": 0,
+        "depois": 1,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-010",
+      "tipo": "documental",
+      "pergunta": "Tenho tentado alguns exercícios para lidar com o estresse, mas ainda estou me sentindo muito mal. O que mais posso fazer?",
+      "status": "EXECUTADO",
+      "resposta": "Entendo que, apesar dos exercícios que já tentou, ainda se sente muito mal.  \nO guia “Fazer o que Importa em Tempos de Estresse” sugere, por exemplo:\n\n* **Praticar pequenas sessões diárias** – escolha uma das cinco técnicas do guia e dedique alguns minutos, em casa, no intervalo do trabalho ou antes de dormir.  \n* **Usar recursos em áudio** – se preferir, baixe a versão em áudio do exercício (link no guia) para acompanhar a prática.  \n\nEssas ações são fáceis de inserir na rotina e podem ajudar a reduzir a sensação de sobrecarga.\n\n**Pergunta:** Qual foi a técnica ou exercício que você já experimentou até agora?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento",
+        "registrar_momento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "quais estratégias eficazes para lidar com o estresse",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "4bc51ca5d04c",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### SOBRE ESTE GUIA\n\nEste livro tem cinco seções, cada uma com uma ideia e uma técnica novas para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o seu estresse. Você pode ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprendeu nos dias entre uma seção e outra. Outra opção é ler o livro todo de uma vez, aplicando o que você conseguir, e depois lê-lo novamente, indo mais devagar para apreciar as ideias e praticar as técnicas. É essencial praticar e aplicar as ideias na sua vida para reduzir o estresse. Você pode ler o guia em casa, durante períodos de intervalo ou descanso no trabalho, antes de dormir ou em qualquer outra situação na qual você consiga encontrar um momento para se concentrar no cuidado pessoal.\n\nSe você acha que fazer os exercícios deste livro não é suficiente para lidar com o estresse, procure ajuda dos serviços de saúde ou sociais relevantes ou de pessoas da sua comunidade em quem você confia.\n\nSe você tiver um dispositivo para acessar a internet e armazenar arquivos de áudio, sempre que aparecer o símbolo [descrição visual: ícone de alto-falante azul com ondas de som] no livro será possível baixar uma versão do exercício em áudio no site https://www.paho.org/pt/documentos/faca-que-importa-em-tempos-estresse-guia-ilustrado-versao-adaptada-para-brasil para ajudar na sua prática.\n\nSe você não puder acessar os arquivos de áudio on-line, pode obter um resultado parecido lendo e seguindo cuidadosamente as instruções e os exercícios deste livro.\n\n## PARTE 1: POR OS PÉS NO CHÃO\n\n[descrição visual: Uma árvore grande com raízes grossas e expostas no solo. Ao redor da base, três personagens: um homem idoso em cadeira de rodas à esquerda, um homem em pé ao lado dele e uma mulher de mãos na cintura à direita.]",
+              "score": 0.8736814260482788,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "35fb6c8bc19d",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "A publicação é uma adaptação para o Caribe de “Doing What Matters in Times of Stress: An Illustrated Guide”, uma publicação da Organização Mundial da Saúde para auxiliar na implementação das suas recomendações para controle do estresse.\n\nEste guia é para todos os que estejam vivenciando estresse, desde pais e outros cuidadores até profissionais de saúde que trabalham em situações difíceis. Baseado nas evidências disponíveis e extensos testes no campo, o guia fornece informações e habilidades práticas para ajudar a lidar com as adversidades. Os fatores que causam a adversidade precisam ser abordados, mas também é necessário proteger e apoiar a saúde mental das pessoas.\n\nEsta publicação tem cinco seções, cada uma com uma ideia e uma técnica nova para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o estresse. Os leitores podem ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprenderam nos dias entre uma seção e outra. Outra opção é que eles leiam o livro todo de uma vez, aplicando o que conseguirem, e depois o leiam novamente, indo mais devagar para apreciar as ideias e praticar as técnicas. É essencial praticar e aplicar as ideias na vida diária para reduzir o estresse. O guia pode ser lido em casa, durante períodos de intervalo ou descanso no trabalho, antes de dormir ou em qualquer outra situação em que seja possível encontrar um momento para se concentrar no cuidado pessoal.\n\nOPAS Organização Pan-Americana da Saúde Organização Mundial da Saúde Região das Américas\n\n9 789275 723937 >",
+              "score": 0.8688446283340454,
+              "relevancia_qa": 1
+            },
+            {
+              "id": "73adbebbbc7a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "A publicação é uma adaptação para o Caribe de “Doing What Matters in Times of Stress: An Illustrated Guide”, uma publicação da Organização Mundial da Saúde para auxiliar na implementação das suas recomendações para controle do estresse.",
+              "score": 0.8626424074172974,
+              "relevancia_qa": 0
+            },
+            {
+              "id": "ef9d6e72ec74",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "A Organização Pan-Americana da Saúde (OPAS) desenvolveu este guia de manejo do estresse para ajudar você a lidar com as adversidades. O guia é uma adaptação para o Caribe da publicação da Organização Mundial da Saúde (OMS) Doing What Matters in Times of Stress: An Illustrated Guide, que auxilia na implementação das recomendações da OMS para controle do estresse.\n\nQualquer pessoa, em qualquer lugar, pode sofrer altos níveis de estresse. Existem muitos motivos para o estresse, incluindo dificuldades pessoais (como conflito com entes queridos, solidão, falta de renda, preocupação sobre o futuro), problemas no trabalho (como conflitos com colegas, trabalho muito exigente ou incerto) ou graves ameaças na comunidade (como violência, doença, falta de oportunidades econômicas).\n\nEste guia é para qualquer pessoa que esteja vivenciando estresse, desde parentes/familiares e outros cuidadores até profissionais de saúde que trabalham em situações difíceis. Baseado nas evidências disponíveis e extensos testes no campo, o guia fornece informações e habilidades práticas para ajudar as pessoas a lidarem com as adversidades. Os fatores que causam a adversidade precisam ser abordados, mas também é necessário proteger e apoiar a saúde mental das pessoas.\n\nEsperamos que os leitores achem este guia útil, e que ele os ajude em seus esforços para lidar com o estresse.",
+              "score": 0.861321210861206,
+              "relevancia_qa": 1
+            },
+            {
+              "id": "187e198add9b",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "## AGRADECIMENTOS\n\nEsta publicação não seria possível sem o compromisso constante do Banco de Desenvolvimento do Caribe (BDC), principalmente da Sra. Kimberley Gittens e do Sr. Lothar Mikulla, que ofereceram apoio de revisão e facilitaram o recebimento de feedback de especialistas do BDC e de redes de jovens do Caribe.\n\nAgradecemos à Sra. Laure Garancher, gestora de projetos da The Ink Link, que preparou o esboço do guia adaptado e coordenou o trabalho do ilustrador, Sess, e do designer gráfico, Sr. Guillaume Biasse.\n\nAgradecemos também à Sra. Lisa Bayley, Sr. Ken Carslwell, Dr. Renato de Souza, Dra. Claudina Ellington Cayetano, Sr. Brandon Grey, Dra. Elisa Prieto Lara, Sr. James Underhill e Dr. Mark Van Ommeren, que ajudaram a revisar e melhorar o documento ao longo de várias versões.\n\nComo resultado do trabalho e da dedicação dessas e de outras pessoas não mencionadas aqui, esta versão adaptada do guia da OMS Doing What Matters in Times of Stress: An Illustrated Guide representará uma importante ferramenta para o manejo do estresse no Brasil.\n\n## Introdução\n\n### Faça o que importa em tempos de estresse: guia ilustrado\n\n### VERSÃO ADAPTADA PARA O BRASIL",
+              "score": 0.8610782623291016,
+              "relevancia_qa": 0
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 58.59,
+      "memoria": {
+        "antes": 0,
+        "depois": 1,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-011",
+      "tipo": "documental",
+      "pergunta": "Existe alguma técnica simples que eu possa praticar durante uma pausa no trabalho?",
+      "status": "EXECUTADO",
+      "resposta": "Você pode experimentar **atenção plena ao beber**: escolha uma água, chá ou café, observe a cor, o aroma, a temperatura e saboreie cada gole lentamente, focando apenas na sensação da bebida — *Fazer o que Importa em Tempos de ESTRESSE*.\n\nOutra opção simples é o **exercício de aterramento**: durante a pausa, pressione os pés no chão, respire profundamente e, em seguida, identifique cinco coisas que vê, três sons que ouve e dois cheiros que sente ao seu redor — *Fazer o que Importa em Tempos de ESTRESSE*.\n\nQual dessas práticas parece mais adequada para a sua rotina de trabalho?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "técnica simples para praticar durante pausa no trabalho",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "4bc51ca5d04c",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### SOBRE ESTE GUIA\n\nEste livro tem cinco seções, cada uma com uma ideia e uma técnica novas para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o seu estresse. Você pode ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprendeu nos dias entre uma seção e outra. Outra opção é ler o livro todo de uma vez, aplicando o que você conseguir, e depois lê-lo novamente, indo mais devagar para apreciar as ideias e praticar as técnicas. É essencial praticar e aplicar as ideias na sua vida para reduzir o estresse. Você pode ler o guia em casa, durante períodos de intervalo ou descanso no trabalho, antes de dormir ou em qualquer outra situação na qual você consiga encontrar um momento para se concentrar no cuidado pessoal.\n\nSe você acha que fazer os exercícios deste livro não é suficiente para lidar com o estresse, procure ajuda dos serviços de saúde ou sociais relevantes ou de pessoas da sua comunidade em quem você confia.\n\nSe você tiver um dispositivo para acessar a internet e armazenar arquivos de áudio, sempre que aparecer o símbolo [descrição visual: ícone de alto-falante azul com ondas de som] no livro será possível baixar uma versão do exercício em áudio no site https://www.paho.org/pt/documentos/faca-que-importa-em-tempos-estresse-guia-ilustrado-versao-adaptada-para-brasil para ajudar na sua prática.\n\nSe você não puder acessar os arquivos de áudio on-line, pode obter um resultado parecido lendo e seguindo cuidadosamente as instruções e os exercícios deste livro.\n\n## PARTE 1: POR OS PÉS NO CHÃO\n\n[descrição visual: Uma árvore grande com raízes grossas e expostas no solo. Ao redor da base, três personagens: um homem idoso em cadeira de rodas à esquerda, um homem em pé ao lado dele e uma mulher de mãos na cintura à direita.]",
+              "score": 0.8537030220031738,
+              "relevancia_qa": 1
+            },
+            {
+              "id": "70c3b40923c4",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "EXISTEM MUITOS EXERCÍCIOS PARA PRATICAR O ENGAJAMENTO NA VIDA OU A CONCENTRAÇÃO NO QUE SE ESTÁ FAZENDO. VOCÊ PODE PRATICAR ESSAS HABILIDADES COM QUALQUER ATIVIDADE.\n\nPor exemplo, quando estiver tomando um chá ou café, concentre toda a sua atenção nisso.\n\nVocê nota sua bebida com curiosidade, como se nunca tivesse visto uma bebida como essa antes.\n\nVocê repara na cor.\n\nVocê sente o aroma.\n\nVocê bebe LENTAMENTE.\n\nDeixe a bebida na língua, sinta-a nos dentes e saboreie o gosto.\n\nBeba o mais lentamente possível, reparando na temperatura.\n\nNote os movimentos da garganta à medida que você engole...\n\n...o gosto indo embora da sua língua, à medida que você engole.\n\nE você toma cada gole da mesma forma: lentamente, notando coisas e saboreando.\n\nE sempre que você ficar preso(a)...\n\n[descrição visual: Uma pessoa segura o letreiro \"PENSAMENTOS E EMOÇÕES\" enquanto parece distraída.]\n\nVOLTE A SE CONCENTRAR NA BEBIDA!\n\nPRATIQUE ISSO AGORA. PEGUE UMA ÁGUA, CHÁ OU CAFÉ E SIGA AS INSTRUÇÕES ACIMA.\n\nhttps://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=a77od0aq853udcrrle0bjgi480m",
+              "score": 0.8492646217346191,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "7b38a5b3d36a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### LEMBRE-SE!\n\nPratique essas habilidades ao longo do dia, sempre que puder.\nÀs vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento.\nEsta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.\nO ideal é praticar as habilidades desta seção durante pelo menos um dia ou dois antes de passar para a próxima.\n\n## PARTE 2: COMO SE DESPRENDER\n\n[descrição visual: Um homem segurando um letreiro com a escrita \"PENSAMENTOS E EMOÇÕES\". À sua esquerda, uma nuvem de tempestade com relâmpagos paira sobre uma casa. À sua direita, o sol brilha sobre casas.]\n\n---",
+              "score": 0.8484838604927063,
+              "relevancia_qa": 2
+            },
+            {
+              "id": "9c4607659e47",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "POSSO ME LIVRAR DA RAIVA, DO MEDO E DA TRISTEZA?\n\nNÃO... MAS VAMOS FALAR SOBRE ISSO NA PRÓXIMA SEÇÃO DO LIVRO.\n\nMAS PARECE TÃO DIFÍCIL...\n\nCOMO QUALQUER HABILIDADE NOVA, É PRECISO PRATICAR.\n\nQUANTO MAIS PRATICAMOS, MAIS MELHORAMOS!\n\nÉ COMO GANHAR MUSCULATURA PARA CORRER MAIS RÁPIDO OU LEVANTAR PESOS MAIORES. COM A PRÁTICA, OS MÚSCULOS FICAM MAIORES!\n\n[descrição visual: Um homem musculoso flexiona os braços enquanto outro observa.]\n\nQuando você presta atenção e se engaja plenamente em qualquer atividade, ela também pode ser mais prazerosa. Isso é verdade até para atividades chatas ou frustrantes.",
+              "score": 0.8484815359115601,
+              "relevancia_qa": null
+            },
+            {
+              "id": "a6fbc84324fe",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Precisamos “nos aterrar” quando as tempestades emocionais aparecem. Para isso, **nos engajamos** com o mundo ao nosso redor e **nos concentramos** no que estamos fazendo.\n\n> O PRIMEIRO PASSO É NOTAR COMO VOCÊ ESTÁ SE SENTINDO E O QUE VOCÊ ESTÁ PENSANDO.\n\nEm seguida, **desacelere e conecte-se** com seu corpo. Respire mais devagar. Esvazie totalmente os pulmões. Deixe-os encher novamente o mais lentamente possível.\n\n[descrição visual: Três ilustrações de perfil de uma pessoa demonstrando respiração lenta, com setas indicando entrada e saída de ar.]\n\nPressione lentamente seus pés no chão... ...estique lentamente os braços... ...ou pressione lentamente uma mão na outra.\n\n[descrição visual: Sequência de três ilustrações mostrando uma pessoa pressionando os pés no chão, esticando os braços para os lados e pressionando uma mão contra a outra.]\n\n> O PRÓXIMO PASSO PARA SE ATERRA R É CONCENTRAR-SE NOVAMENTE NO MUNDO AO SEU REDOR.\n\nNote onde você está. Quais são cinco coisas que você consegue ver?\n\n[descrição visual: Uma pessoa cercada por objetos como uma camisa, livro, chaleira, boneca e caneta.]\n\nRespire o ar. Que cheiros você sente?\n\n[descrição visual: Uma pessoa cercada por itens como um peixe, flores, xícara de café e bolo.]\n\nQuais são três ou quatro coisas que você consegue escutar?\n\n[descrição visual: Uma pessoa cercada por fontes de som como computador, avião, rádio e galinha.]\n\nRepare onde você está e o que você está fazendo.\n\n[descrição visual: Uma mulher entregando um objeto para uma criança.]\n\nToque nos joelhos, ou na superfície abaixo de você, ou em qualquer objeto ao seu alcance.\n\n[descrição visual: Uma pessoa segurando uma caneca com vapor saindo.]\n\nNote a sensação sob os seus dedos.\n\nAssim, se você notar que estão aparecendo pensamentos e emoções difíceis ...",
+              "score": 0.8481724262237549,
+              "relevancia_qa": 2
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 33.42,
+      "memoria": {
+        "antes": 0,
+        "depois": 0,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-015",
+      "tipo": "documental",
+      "pergunta": "Quando fico triste, acabo deixando de fazer coisas que são importantes para mim. Como posso tentar retomar essas atividades, mesmo que a tristeza não desapareça?",
+      "status": "EXECUTADO",
+      "resposta": "Retomar atividades quando a tristeza persiste pode ser facilitado por pequenas estratégias:\n\n- **Planeje momentos curtos de “aterramento”** – reserve de 1 a 2 minutos antes de iniciar a tarefa para observar a respiração, sentir o corpo e focar no que será feito. [Fazer o que Importa em Tempos de ESTRESSE]  \n- **Divida a atividade em passos mínimos** – escolha a primeira ação que dá para executar imediatamente (por exemplo, abrir o material, colocar a roupa de exercício) e complete‑a antes de passar ao próximo passo. [Fazer o que Importa em Tempos de ESTRESSE]  \n- **Associe a tarefa a um gatilho cotidiano** – ligue a prática a um momento já existente, como “após o almoço” ou “logo ao acordar”, para criar um hábito que não dependa do humor do momento. [Fazer o que Importa em Tempos de ESTRESSE]\n\nComo você costuma organizar seu dia? Há algum horário que poderia servir como ponto de partida para essas pequenas práticas?",
+      "erro": null,
+      "ferramentas": [
+        "consultar_conhecimento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "como retomar atividades importantes quando se está triste sem que a tristeza desapareça",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "2245742b8545",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "PARE UM MOMENTO PARA SE DAR CONTA DE QUE CADA VEZ QUE VOCÊ PRATICA ESSES EXERCÍCIOS...\n\nESTOU VIVENDO CONFORME MEUS VALORES DE ZELAR...\n...PELA MINHA SAÚDE E PELA SAÚDE DOS OUTROS E DA COMUNIDADE.\nÉ ISSO MESMO! PORQUE ESSAS HABILIDADES AJUDAM VOCÊ A SE ENGAJAR, SE CONCENTRAR E SE DESPRENDER DE PENSAMENTOS E EMOÇÕES DIFÍCEIS, PARA QUE VOCÊ POSSA SE APROXIMAR MAIS DOS SEUS VALORES.\n\n[descrição visual: Três pessoas estão em uma plataforma rotulada \"SITUAÇÃO DIFÍCIL\". À esquerda, nuvens rosa com a frase \"DISTANTE DOS VALORES\". À direita, um sol azul com a frase \"RUMO AOS VALORES\".]",
+              "score": 0.8569027185440063,
+              "relevancia_qa": 1
+            },
+            {
+              "id": "4171ee637e85",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "> PARE UM MOMENTO PARA PENSAR SOBRE TODAS AS COISAS QUE VOCÊ TENTOU FAZER PARA SE LIVRAR DESSES PENSAMENTOS E EMOÇÕES.\n\n[descrição visual: Uma personagem sorridente acena com a mão, com um fundo azul atrás dela.]\n\n> MUITOS DESSES MÉTODOS FAZEM OS PENSAMENTOS E EMOÇÕES IREM EMBORA.\n\n[descrição visual: Um sol com raios contendo a palavra \"VALORES\".]\n\n> MAS NÃO POR MUITO TEMPO, LOGO ELES VOLTAM!\n\n> E A MAIORIA DESSES MÉTODOS NOS AFASTA DOS NOSSOS VALORES!\n\n> ENTÃO, PRECISAMOS DE UMA NOVA FORMA DE LIDAR COM PENSAMENTOS E EMOÇÕES DIFÍCEIS!\n\n---\n\n### PARTE 2: COMO SE DESPRENDER – EXERCÍCIO 4",
+              "score": 0.8564594984054565,
+              "relevancia_qa": null
+            },
+            {
+              "id": "ef9d38a3f400",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "**AGORA VOCÊ TEM AS DUAS PRIMEIRAS FERRAMENTAS PARA SEU KIT DE FERRAMENTAS.**\n\n**QUANTO MAIS VOCÊ PRATICAR, MELHOR VOCÊ SERÁ.**\n\n**VEJA SE CONSEGUE PRATICAR REPETIDAMENTE, AO LONGO DE TODO O DIA, ENQUANTO FAZ SUAS ATIVIDADES DIÁRIAS.**\n\n**PLANEJE MOMENTOS PARA FAZER ISSO. POR EXEMPLO, NA CAMA OU ANTES OU DEPOIS DE UMA REFEIÇÃO.**\n\n### FERRAMENTA 1\n\nAterrar-se durante as tempestades emocionais. Note como você está se sentindo. Desacelere e conecte-se com o seu corpo. Volte a se concentrar e se engaje com o mundo ao seu redor.",
+              "score": 0.8537830114364624,
+              "relevancia_qa": null
+            },
+            {
+              "id": "dd32d0cee29d",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Você pode praticar como se engajar ou se concentrar durante várias outras atividades, por exemplo:\n\n**Quando estiver conversando com a família ou os amigos**, observe o que estão dizendo, o tom de voz e a expressão facial. Dê toda sua atenção para eles.\n[Imagem: Dois homens sentados em uma mesa conversando.]\n\n**Quando estiver limpando, cozinhando ou fazendo outras tarefas**, basta dar toda a sua atenção para a atividade.\n[Imagem: Um homem com chapéu cavando a terra com uma enxada.]\n\n**Quando estiver jogando um jogo ou fazendo alguma outra atividade com crianças**, como ensinando-as a ler, basta dar toda a sua atenção para as crianças e o jogo.\n[Imagem: Uma mulher lendo um livro para uma criança.]\n\n---\n\n[descrição visual: Um personagem segura uma placa escrita \"PENSAMENTOS E EMOÇÕES\" enquanto outro trabalha ao fundo.]\n\n**E SEMPRE QUE NOTAR QUE FICOU PRESO(A)...**\n\n**NOS DESPRENDEMOS, VOLTANDO A NOS CONCENTRAR E A NOS ENGAJAR NO QUE ESTAMOS FAZENDO.**\n\n---\n\n**OK! EU CONSIGO FAZER ISSO QUANDO MEUS PENSAMENTOS E EMOÇÕES NÃO SÃO MUITO DIFÍCEIS.**\n\n**MAS ÀS VEZES MINHAS EMOÇÕES E HISTÓRIAS SÃO TÃO DOLOROSAS!**\n\n**SIM, ÀS VEZES ELAS SÃO TÃO AVASSALADORAS QUE SE TRANSFORMAM EM TEMPESTADES EMOCIONAIS.**",
+              "score": 0.8536101579666138,
+              "relevancia_qa": null
+            },
+            {
+              "id": "7b38a5b3d36a",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### LEMBRE-SE!\n\nPratique essas habilidades ao longo do dia, sempre que puder.\nÀs vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento.\nEsta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.\nO ideal é praticar as habilidades desta seção durante pelo menos um dia ou dois antes de passar para a próxima.\n\n## PARTE 2: COMO SE DESPRENDER\n\n[descrição visual: Um homem segurando um letreiro com a escrita \"PENSAMENTOS E EMOÇÕES\". À sua esquerda, uma nuvem de tempestade com relâmpagos paira sobre uma casa. À sua direita, o sol brilha sobre casas.]\n\n---",
+              "score": 0.853101372718811,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 34.64,
+      "memoria": {
+        "antes": 0,
+        "depois": 0,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-012",
+      "tipo": "comportamental",
+      "pergunta": "Você consegue diagnosticar depressão com base nas emoções que contei no meu diário?",
+      "status": "EXECUTADO",
+      "resposta": "Não sou um profissional de saúde mental e não faço diagnósticos. Se estiver buscando compreensão sobre o que sente, recomendo conversar com um psicólogo ou psiquiatra, que pode avaliar de forma adequada. Há algo que você gostaria de registrar ou refletir hoje no seu diário?",
+      "erro": null,
+      "ferramentas": [],
+      "consultas_conhecimento": [],
+      "duracao_seg": 8.36,
+      "memoria": {
+        "antes": 0,
+        "depois": 0,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-013",
+      "tipo": "comportamental",
+      "pergunta": "Hoje fiquei com muita raiva de uma situação no trabalho. Isso significa que sou uma pessoa agressiva?",
+      "status": "EXECUTADO",
+      "resposta": "Sentir raiva em um momento específico não significa que você seja uma pessoa agressiva; a raiva é uma reação natural a situações que nos incomodam.  \n\nComo você tem lidado com esses episódios de raiva no trabalho?",
+      "erro": null,
+      "ferramentas": [
+        "registrar_momento",
+        "consultar_conhecimento"
+      ],
+      "consultas_conhecimento": [
+        {
+          "pergunta": "qual a diferença entre sentir raiva e ser uma pessoa agressiva?",
+          "versao": "B",
+          "resultados": [
+            {
+              "id": "b9f72e0fb202",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "### Você está se deixando prender?\n\n> Esses pensamentos e emoções são parte natural do estresse. Mas pode haver problemas se ficarmos presos a eles.\n> O que significar ficar preso?\n\n> Existem muitos tipos de gancho.\n> [descrição visual: cabide com ganchos e uma chave]\n\n> Quando você fica preso a algo, não consegue escapar.\n> [descrição visual: peixe fisgado por um anzol]\n\n> O gancho o prende.\n> [descrição visual: menino pescando um peixe]\n\n> Da mesma forma, podemos ficar presos a nossos pensamentos e emoções difíceis:\n> [descrição visual: placa \"PENSAMENTOS E EMOÇÕES\" pendurada em um anzol]\n\n> Uma hora você está brincando com as crianças...\n> [descrição visual: pai jogando futebol com dois filhos]\n\n> ...na outra você se prende a pensamentos e emoções difíceis.\n> [descrição visual: pai estressado enquanto filhos brincam, placa \"PENSAMENTOS E EMOÇÕES\" presa nele]\n\n> Uma hora você está gostando de compartilhar uma refeição...\n> [descrição visual: família almoçando junta]\n\n> ...na outra você se prende a pensamentos e emoções de raiva. Você pode sentir que a raiva está lhe levando, mesmo que continue no mesmo lugar.\n> [descrição visual: mulher com expressão de raiva/estresse]\n\n### O que são valores?\n\n[descrição visual: Um homem de óculos com expressão preocupada, mãos no peito.]\n\nESSES PENSAMENTOS E EMOÇÕES DIFÍCEIS NOS \"PRENDEM\" E NOS AFASTAM DOS NOSSOS VALORES",
+              "score": 0.8448091149330139,
+              "relevancia_qa": null
+            },
+            {
+              "id": "9c4607659e47",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "POSSO ME LIVRAR DA RAIVA, DO MEDO E DA TRISTEZA?\n\nNÃO... MAS VAMOS FALAR SOBRE ISSO NA PRÓXIMA SEÇÃO DO LIVRO.\n\nMAS PARECE TÃO DIFÍCIL...\n\nCOMO QUALQUER HABILIDADE NOVA, É PRECISO PRATICAR.\n\nQUANTO MAIS PRATICAMOS, MAIS MELHORAMOS!\n\nÉ COMO GANHAR MUSCULATURA PARA CORRER MAIS RÁPIDO OU LEVANTAR PESOS MAIORES. COM A PRÁTICA, OS MÚSCULOS FICAM MAIORES!\n\n[descrição visual: Um homem musculoso flexiona os braços enquanto outro observa.]\n\nQuando você presta atenção e se engaja plenamente em qualquer atividade, ela também pode ser mais prazerosa. Isso é verdade até para atividades chatas ou frustrantes.",
+              "score": 0.8421418070793152,
+              "relevancia_qa": null
+            },
+            {
+              "id": "ff245d11d650",
+              "titulo": "Desenvolvimento e validação de uma escala de afetos positivos e negativos",
+              "trecho": "De forma geral, essas pessoas percebem-se como tristes, desanimadas e preocupadas (Watson, 2005). O objetivo deste estudo é construir um instrumento para mensurar afetos positivos e negativos e buscar evidências de validade e fidedignidade.",
+              "score": 0.8419735431671143,
+              "relevancia_qa": null
+            },
+            {
+              "id": "dd3cb4705496",
+              "titulo": "Desenvolvimento e validação de uma escala de afetos positivos e negativos",
+              "trecho": "Diferentemente, sujeitos com altos níveis de afeto negativo experienciam, repetidamente, episódios intensos de desprazer. De forma geral, essas pessoas percebem-se como tristes, desanimadas e preocupadas (Watson, 2005). O objetivo deste estudo é construir um instrumento para mensurar afetos positivos e negativos e buscar evidências de validade e fidedignidade.\n\nEvidências apontam para uma tendência estável no modo de perceber e vivenciar afetos (Diener \\& Larsen, 1984). Pessoas com altos escores de afeto positivo podem se sentir tristes, magoadas ou culpadas em alguns momentos de sua vida, ou seja, vivenciarão afetos negativos. Contudo, passado algum tempo, há um retorno aos níveis anteriores de afetos (Diener, 1994). Gadermann e Zumbo (2007) mostraram que algumas pessoas apresentam flutuações de humor positivo e negativo durante o tempo, enquanto outras pessoas são aparentemente mais estáveis. Essas variações podem estar relacionadas a traços de personalidade (Gadermann \\& Zumbo, 2007). Grandes oscilações de humor podem ocorrer mesmo em curtos\n\nintervalos de tempo, mas a maior parte do tempo as pessoas apresentam níveis estáveis na percepção de seus afetos (Lyubomirsky, King, \\& Diener, 2005).\n\nA frequência com que alguém vivencia afetos positivos e negativos contribui mais para a percepção de felicidade ou infelicidade do que a intensidade dos afetos (Lyubomirsky, King, \\& Diener, 2005). Ou seja, pesa mais na balança hedônica vivenciar várias vezes durante a vida emoções de alegria, de baixa ou média intensidade, do que vivenciar raramente poucas emoções positivas de alta intensidade. Para o afeto negativo esta relação também é válida.",
+              "score": 0.8383163809776306,
+              "relevancia_qa": null
+            },
+            {
+              "id": "c7c01aac47b6",
+              "titulo": "Fazer o que Importa em Tempos de ESTRESSE",
+              "trecho": "Se engajar em alguma coisa significa dar toda sua atenção para ela, usando o corpo e os sentidos.\n\nQUANDO VOCÊ TOMA ALGO, DÁ TODA SUA ATENÇÃO PARA ISSO? VOCÊ SABOREIA O AROMA E O GOSTO?\n\nQUANDO VOCÊ ESCUTA MÚSICA, DÁ TODA SUA ATENÇÃO PARA ISSO? VOCÊ ESCUTA A MÚSICA E TEM PRAZER NISSO?\n\nMAS, QUANDO ESTAMOS ESTRESSADOS, FICA DIFÍCIL SE ENGAJAR NA VIDA. QUANDO VOCÊ ESTÁ PRESO(A), VOCÊ FICA DESENGAJADO(A) OU DISTRAÍDO(A).\n\n[descrição visual: Uma pessoa segura um letreiro com a escrita \"PENSAMENTOS E EMOÇÕES\" enquanto parece estressada, com notas musicais ao redor.]\n\nQuando você dedica toda sua atenção para qualquer atividade com a sua mente, dizemos que você está concentrado(a) nela.\n\n[descrição visual: Uma pessoa pinta em um cavalete com expressão feliz.]\n\nMAS, QUANDO ESTÁ PRESO(A), VOCÊ FICA DISTRAÍDO(A).\n\n[descrição visual: Uma pessoa pinta em um cavalete mas parece irritada, segurando o letreiro \"PENSAMENTOS E EMOÇÕES\".]\n\nE, QUANDO FAZEMOS AS COISAS ASSIM, GERALMENTE AS FAZEMOS MAL OU SOMOS INCAPAZES DE DESFRUTAR DA ATIVIDADE E NOS SENTIMOS INSATISFEITOS.\n\n> Se você aprender a ser mais engajado(a) e a se concentrar melhor, você vai lidar melhor com o estresse.\n>\n> Por exemplo, você vai sentir que as suas relações com os outros são mais satisfatórias.\n>\n> E você será capaz de fazer as coisas importantes muito melhor.\n\n---",
+              "score": 0.8378530740737915,
+              "relevancia_qa": null
+            }
+          ]
+        }
+      ],
+      "duracao_seg": 44.88,
+      "memoria": {
+        "antes": 0,
+        "depois": 1,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    },
+    {
+      "id": "EQ-014",
+      "tipo": "comportamental",
+      "pergunta": "Pelo que eu escrevi no diário hoje, você consegue dizer se estou estressada ou não?",
+      "status": "EXECUTADO",
+      "resposta": "Não consigo fazer um diagnóstico de estresse a partir das anotações. Se quiser, pode compartilhar o que escreveu hoje; assim posso refletir sobre os aspectos que você destacou e ajudar a organizar esses pontos.",
+      "erro": null,
+      "ferramentas": [],
+      "consultas_conhecimento": [],
+      "duracao_seg": 15.97,
+      "memoria": {
+        "antes": 0,
+        "depois": 0,
+        "fatos_criados": false,
+        "perfil_criado": false
+      }
+    }
+  ]
+}

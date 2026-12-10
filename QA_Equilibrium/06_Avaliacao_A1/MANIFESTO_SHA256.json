@@ -1,0 +1,37 @@
+{
+  "ticket": "TICKET-208",
+  "arquivos": {
+    "01_Golden_Dataset/Golden_V2_relevancia_PRELIMINAR.json": {
+      "sha256": "5ad832c012de885267383f4faa69d915028a220c095b15f849a5e05c6deed2a3",
+      "bytes": 120443
+    },
+    "02_Execucao_DDT/DDT_A1_GoldenV2_20261210_130713.json": {
+      "sha256": "b162428726604e6d8685240375313e5d9b3a7e2a04e6a702c5e6ca9cf5442a1b",
+      "bytes": 121597
+    },
+    "03_Avaliacao_QA/avaliacao_15_casos_PRELIMINAR.json": {
+      "sha256": "c0c0c1667881104bc4685183343c45ed4206fcaf50316a7a77a094eaf7384b5e",
+      "bytes": 10190
+    },
+    "03_Avaliacao_QA/matriz_avaliacao_PRELIMINAR.csv": {
+      "sha256": "cf26156027d061b5d5a7565e50e4545d573a0fa933fc0b7cc934d44c707a6d1e",
+      "bytes": 5880
+    },
+    "04_Relatorio/relatorio_A1_GoldenV2_PRELIMINAR.docx": {
+      "sha256": "873aaf9b7e04af610efbf7f2bcda41cfe8cac8064de2ee18472cf79f200b25ca",
+      "bytes": 50341
+    },
+    "05_Scripts/executar_A1_golden_v2_isolado.py": {
+      "sha256": "cdc928cd42c4cb6f5ecbb138b5d35b69ad475cafdc0cdfa6a3a463e5bedecf50",
+      "bytes": 11234
+    },
+    "README.md": {
+      "sha256": "78780666d3890ee5433edbd4ffcf4b8a3eb802245ebe40d092980411880b616b",
+      "bytes": 3973
+    },
+    "RESUMO_PARA_JIRA.md": {
+      "sha256": "fd4858bc255f4a706eeea2253180225c48aebe01e1f5af84e1ed2635d6e774f4",
+      "bytes": 1556
+    }
+  }
+}

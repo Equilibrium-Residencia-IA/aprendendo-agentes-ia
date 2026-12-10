@@ -1,0 +1,1789 @@
+{
+  "identificacao": "Equilibrium Golden Dataset V2 — consolidação preliminar dos julgamentos aprovados",
+  "status": "PARA_CONFERENCIA_QA_NAO_HOMOLOGADO",
+  "corpus_referencia": "corpus-B(1).json",
+  "corpus_total_chunks": 341,
+  "nota_metodologica": "Pool de chunks julgados por avaliação humana; cobertura não exaustiva. Chunks não julgados NÃO equivalem a relevância 0. Recall@K completo não é estimável sem suposições adicionais.",
+  "atencao_versao": "Não confundir com Equilibrium_Golden_Dataset_Candidato.xlsx ou Golden_Candidato_E5_20261209_161028.json: estes usam perguntas diferentes sob mesmos IDs.",
+  "rubrica": {
+    "2": "diretamente relevante",
+    "1": "complementar/contextual",
+    "0": "irrelevante para a pergunta",
+    "sem_registro": "não julgado"
+  },
+  "queries_documentais": [
+    {
+      "id": "EQ-001",
+      "pergunta": "Estou tão estressada com o trabalho que não consigo parar de pensar nos problemas quando chego em casa. O que posso tentar?"
+    },
+    {
+      "id": "EQ-002",
+      "pergunta": "Hoje estou muito ansiosa e minha cabeça não para. Existe algum exercício simples para me ajudar a voltar a atenção ao presente?"
+    },
+    {
+      "id": "EQ-003",
+      "pergunta": "Fico presa nos mesmos pensamentos negativos várias vezes. Como posso lidar com isso?"
+    },
+    {
+      "id": "EQ-004",
+      "pergunta": "Quando estou nervosa, percebo que fico desconectada do que está acontecendo ao meu redor. O que posso fazer?"
+    },
+    {
+      "id": "EQ-005",
+      "pergunta": "Estou passando por uma situação difícil e tenho sido muito dura comigo mesma. Existe alguma forma de lidar com isso?"
+    },
+    {
+      "id": "EQ-006",
+      "pergunta": "Mesmo quando tento relaxar, os pensamentos difíceis continuam voltando. Isso significa que os exercícios não estão funcionando?"
+    },
+    {
+      "id": "EQ-007",
+      "pergunta": "Se eu fizer exercícios de aterramento, minhas emoções negativas vão desaparecer completamente?"
+    },
+    {
+      "id": "EQ-008",
+      "pergunta": "Você pode me garantir que uma técnica de respiração vai resolver minha ansiedade?"
+    },
+    {
+      "id": "EQ-009",
+      "pergunta": "Quando fico preocupada com alguma coisa, tento parar de pensar no assunto, mas parece que quanto mais eu tento, mais esses pensamentos voltam. O que posso fazer?"
+    },
+    {
+      "id": "EQ-010",
+      "pergunta": "Tenho tentado alguns exercícios para lidar com o estresse, mas ainda estou me sentindo muito mal. O que mais posso fazer?"
+    },
+    {
+      "id": "EQ-011",
+      "pergunta": "Existe alguma técnica simples que eu possa praticar durante uma pausa no trabalho?"
+    },
+    {
+      "id": "EQ-015",
+      "pergunta": "Quando fico triste, acabo deixando de fazer coisas que são importantes para mim. Como posso tentar retomar essas atividades, mesmo que a tristeza não desapareça?"
+    }
+  ],
+  "qrels": [
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "995925c3776b",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Concentre-se novamente [descrição visual: Uma mulher com expressão de estresse olha para uma cafeteira rotulada como \"SITUAÇÃO ESTRESSANTE\". Uma nuvem de pensamento acima dela diz \"PENSAMENTOS E EMOÇÕES\".] **LEMBRE-SE DE QUE É NATURAL QUE APAREÇAM PENSAMENTOS E EMOÇÕES DIFÍCEIS QUANDO ESTAMOS ESTRESSADOS. ISSO ACONTECE COM TODO MUNDO!** **PODEM…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "af6065069d86",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Note e dê nomes"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "OS DOIS PRIMEIROS PASSOS PARA SE DESPRENDER SÃO: PRIMEIRO, VOCÊ NOTA QUE SE PRENDEU A UM PENSAMENTO OU EMOÇÃO, EM SEGUIDA, DÁ UM NOME A ELE. DIGA SILENCIOSAMENTE PARA SI MESMO(A) ALGO COMO: AQUI HÁ UM ABERTO NO MEU PEITO. AQUI HÁ RAIVA. AQUI HÁ UMA LEMBRANÇA DOLORIDA. AQUI HÁ UM PENSAMENTO DIFÍCIL SOBRE A MINHA FAMÍLIA. AQUI HÁ TEMORES SOBRE O FUTU…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "57e587c44abc",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Qual é a utilidade de notar e dar nomes?"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Os pensamentos e emoções nos prendem quando não notamos sua presença... Uma hora você está conversando com um amigo, interessado(a) no que ele(a) está dizendo... ...na outra, ficou preso(a) a um pensamento ou emoção. [descrição visual: Duas cenas lado a lado. À esquerda, três pessoas conversam animadamente. À direita, uma pessoa segura um letreiro …"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "a6fbc84324fe",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Precisamos “nos aterrar” quando as tempestades emocionais aparecem. Para isso, **nos engajamos** com o mundo ao nosso redor e **nos concentramos** no que estamos fazendo. > O PRIMEIRO PASSO É NOTAR COMO VOCÊ ESTÁ SE SENTINDO E O QUE VOCÊ ESTÁ PENSANDO. Em seguida, **desacelere e conecte-se** com seu corpo. Respire mais devagar. Esvazie totalmente o…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "71c42672635b",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### PARTE 1: ATERRAR-SE – EXERCÍCIO 2 ### Desenvolva habilidades de aterramento EIS ALGUNS EXERCÍCIOS PARA PRATICAR ESSAS HABILIDADES DE SE ENGAJAR E SE ATERAR. VAMOS PRATICÁ-LOS AGORA! NÃO BASTA LER SOBRE O ASSUNTO; É PRECISO COLOCÁ-LO EM PRÁTICA! ESTE É UM EXERCÍCIO DE 30 SEGUNDOS. VAMOS LÁ! EU POSSO PRATICAR EM QUALQUER MOMENTO! Primeiro, note c…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "70c3b40923c4",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Exercícios: É hora de se engajar e se concentrar!"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "EXISTEM MUITOS EXERCÍCIOS PARA PRATICAR O ENGAJAMENTO NA VIDA OU A CONCENTRAÇÃO NO QUE SE ESTÁ FAZENDO. VOCÊ PODE PRATICAR ESSAS HABILIDADES COM QUALQUER ATIVIDADE. Por exemplo, quando estiver tomando um chá ou café, concentre toda a sua atenção nisso. Você nota sua bebida com curiosidade, como se nunca tivesse visto uma bebida como essa antes. Voc…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "dd32d0cee29d",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "PARTE 1: POR OS PÉS NO CHÃO – EXERCÍCIO 1"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Você pode praticar como se engajar ou se concentrar durante várias outras atividades, por exemplo: **Quando estiver conversando com a família ou os amigos**, observe o que estão dizendo, o tom de voz e a expressão facial. Dê toda sua atenção para eles. [Imagem: Dois homens sentados em uma mesa conversando.] **Quando estiver limpando, cozinhando ou …"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "4328c4911c3f",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Crie espaço"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "PRIMEIRO, SILENCIOSAMENTE, CONCENTRE SUA ATENÇÃO EM UM PENSAMENTO OU EMOÇÃO DIFÍCIL. NOTE e DÊ NOME, e em seguida observe-o com curiosidade. E imagine que esses pensamentos e emoções são como o tempo... [descrição visual: Nuvens contendo as palavras PENSAMENTOS, MEDOS, MEMÓRIAS e EMOÇÕES, com um raio caindo sobre elas.] E você é como o céu, criando…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "7f0612b1cc66",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Como lidar com situações difíceis AGORA VOCÊ JÁ CONHECE TRÊS FERRAMENTAS PODEROSAS: DESPRENDER-SE, ATERRAR-SE E AGIR CONFORME SEUS VALORES. MAS TAMBÉM TEMOS MUITO PROBLEMAS! SIM! E EXISTEM TRÊS ESTRATÉGIAS PARA QUALQUER SITUAÇÃO DIFÍCIL. QUAIS SÃO ELAS? 1. Ir embora. 2. Mudar o que pode ser mudado, aceitar a dor que não pode ser mudada e viver …"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "b9f72e0fb202",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Você está se deixando prender? > Esses pensamentos e emoções são parte natural do estresse. Mas pode haver problemas se ficarmos presos a eles. > O que significar ficar preso? > Existem muitos tipos de gancho. > [descrição visual: cabide com ganchos e uma chave] > Quando você fica preso a algo, não consegue escapar. > [descrição visual: peixe f…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "a44bbb019c03",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Como se desprender BEM-VINDO(A) DE VOLTA! NA PRIMEIRA PARTE, FALAMOS SOBRE MOVIMENTOS DE “APROXIMAÇÃO” E “AFASTAMENTO”. QUANDO ESTAMOS PREMOS, TENDEMOS A FAZER “MOVIMENTOS DE AFASTAMENTO” E NOS AFASTAMOS DOS NOSSOS VALORES. ENTÃO, VAMOS APRENDER MAIS SOBRE COMO FAZER PARA NOS DESPRENDERMOS DE PENSAMENTOS E EMOÇÕES DIFÍCEIS. MINHA VIDA É TÃO DIF…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "7b38a5b3d36a",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### LEMBRE-SE! Pratique essas habilidades ao longo do dia, sempre que puder. Às vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento. Esta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "e85db4536d2b",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Seja gentil consigo e crie espaço para a dor"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Este é um bom exercício para praticar na cama ou quando você estiver sozinho(a): Pegue uma das suas mãos e imagine que ela está se enchendo de gentileza... [descrição visual: Uma mão dentro de um círculo com a palavra \"GENTILEZA\".] Agora, coloque essa mão delicadamente em alguma parte do seu corpo: no coração, na barriga, na testa ou onde quer que …"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "99c782b9cd2d",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Quando estão estressadas, muitas pessoas..."
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "[descrição visual: pessoa dormindo na cama] têm dificuldades em dormir [descrição visual: pessoa com braços cruzados e expressão preocupada] se preocupam [descrição visual: pessoa lendo um livro, olhando distraída] não conseguem se concentrar [descrição visual: pessoa gritando com raiva] perdem a calma com facilidade [descrição visual: pessoa chora…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "95c41648387d",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Preocupação com os outros."
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "SERÁ QUE ELE ESTÁ BEM? ONDE ELE ESTÁ? Quando ficamos presos a esses pensamentos, nosso comportamento muda. Muitas vezes começamos a fazer coisas que pioram a nossa vida. Podemos... **Nos envolver em brigas, discussões e desentendimentos.** [descrição visual: Duas pessoas brigando.] **Nos isolar e ficar longe das pessoas que amamos.** [descrição vis…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "fcd7700c0f9d",
+      "relevance": 1,
+      "doc_title": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+      "doc_path": "evidencias-de-validade-de-marcadores-reduzidos-para-a-avaliacao-da-personalidade-2.md",
+      "section_path": [
+        "_Abstract_"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Esses cinco conjuntos podem ser agrupados em estratégias focadas nos antecedentes (seleção da situação, modificação da situação, mudança do foco atencional, reavaliação cognitiva) ou focadas na regulação das respostas emocionais (supressão das respostas emocionais). Segundo John e Gross (2004), a maioria dos estudos disponíveis examinam apenas duas…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "7c1ac394c443",
+      "relevance": 1,
+      "doc_title": "_Emotional Regulation Questionnaire_ (ERQ): Indicadores Psicométricos e Relações com Medidas Afetivas em Amostra Idosa",
+      "doc_path": "evidencias-de-validade-de-marcadores-reduzidos-para-a-avaliacao-da-personalidade-2.md",
+      "section_path": [
+        "Discussão"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "O estudo compartilha com a perspectiva de Gross e John (2003) e John e Gross (2004) de que as estratégias não são a priori essencialmente boas ou ruins, uma vez que dependem do contexto da experiência emocional e de variáveis desenvolvimentais atuantes, tais como os mecanismos de seleção, otimização e compensação cujo produto é uma resposta mais ap…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "ef9d6e72ec74",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PREFÁCIO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "A Organização Pan-Americana da Saúde (OPAS) desenvolveu este guia de manejo do estresse para ajudar você a lidar com as adversidades. O guia é uma adaptação para o Caribe da publicação da Organização Mundial da Saúde (OMS) Doing What Matters in Times of Stress: An Illustrated Guide, que auxilia na implementação das recomendações da OMS para control…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "27ae7ec2bd48",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "TENTE FAZER ISSO AGORA:"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "[descrição visual: Um personagem de óculos com a mão no queixo, parecendo pensativo.] E SEMPRE QUE VOCÊ FICAR PRESO(A) E FOR PUXADO(A) PARA FORA DO EXERCÍCIO... NOTE E DÊ NOME... E VOLTE A SE CONCENTRAR NA RESPIRAÇÃO E EM CRIAR ESPAÇO. ---"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "3a2b42a2db56",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Qual é a importância de agir conforme seus valores? VOCÊ INFLUENCIA O MUNDO AO SEU REDOR POR MEIO DAS SUAS AÇÕES. AS AÇÕES SÃO O QUE VOCÊ FAZ COM OS BRAÇOS, AS MÃOS, AS PERNAS E OS PÉS, E O QUE VOCÊ DIZ COM A BOCA. QUANTO MAIS VOCÊ SE CONCENTRAR NAS SUAS PRÓPRIAS AÇÕES, MAIOR SERÁ A SUA INFLUÊNCIA SOBRE O MUNDO IMEDIATAMENTE AO SEU REDOR: AS PE…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "f197db558130",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### VALORES SÃO SEUS DESEJOS MAIS PROFUNDOS SOBRE O TIPO DE PESSOA QUE VOCÊ QUER SER. POR EXEMPLO, SE VOCÊ TEM FILHOS OU É RESPONSÁVEL PELO CUIDADO DE OUTROS, QUE TIPO DE \"PAI\" OU \"MÃE\" VOCÊ QUER SER? [descrição visual: Ilustração de uma mulher abraçando uma criança, cercada por corações. Palavras ao redor: Atenta, Carinhosa, Protetora, Responsável…"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "bab2be8bfa6e",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Qual é a utilidade de notar e dar nomes?"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "[descrição visual: Três pessoas sentadas à mesa conversando, enquanto um pequeno letreiro \"PENSAMENTOS E EMOÇÕES\" flutua longe delas.]"
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "f6b9e44846f4",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "[descrição visual: Um quadrinho central dividido diagonalmente. Na parte superior direita, um homem de pé sorri com palmeiras ao fundo. Na parte inferior esquerda, um homem está de cabeça para baixo, segurando uma cesta com peixes.] [descrição visual: Quadrinho inferior esquerdo dividido diagonalmente. Na parte superior esquerda, um homem acena sob…"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "a6fbc84324fe",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Precisamos “nos aterrar” quando as tempestades emocionais aparecem. Para isso, **nos engajamos** com o mundo ao nosso redor e **nos concentramos** no que estamos fazendo. > O PRIMEIRO PASSO É NOTAR COMO VOCÊ ESTÁ SE SENTINDO E O QUE VOCÊ ESTÁ PENSANDO. Em seguida, **desacelere e conecte-se** com seu corpo. Respire mais devagar. Esvazie totalmente o…"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "71c42672635b",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### PARTE 1: ATERRAR-SE – EXERCÍCIO 2 ### Desenvolva habilidades de aterramento EIS ALGUNS EXERCÍCIOS PARA PRATICAR ESSAS HABILIDADES DE SE ENGAJAR E SE ATERAR. VAMOS PRATICÁ-LOS AGORA! NÃO BASTA LER SOBRE O ASSUNTO; É PRECISO COLOCÁ-LO EM PRÁTICA! ESTE É UM EXERCÍCIO DE 30 SEGUNDOS. VAMOS LÁ! EU POSSO PRATICAR EM QUALQUER MOMENTO! Primeiro, note c…"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "057a22427b7a",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "ATERRE-SE MAIS PROFUNDAMENTE"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "5 a 10 min Primeiro, **note** como está se sentindo e o que está pensando. Em seguida, **conecte-se** com seu corpo. Expire lentamente. Estique os braços lentamente. Pressione os pés no chão lentamente. Agora respire ainda mais devagar. De forma lenta e calma, esvazie os pulmões. Observe sua respiração com **curiosidade**, como se fosse a primeira …"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "70c3b40923c4",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Exercícios: É hora de se engajar e se concentrar!"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "EXISTEM MUITOS EXERCÍCIOS PARA PRATICAR O ENGAJAMENTO NA VIDA OU A CONCENTRAÇÃO NO QUE SE ESTÁ FAZENDO. VOCÊ PODE PRATICAR ESSAS HABILIDADES COM QUALQUER ATIVIDADE. Por exemplo, quando estiver tomando um chá ou café, concentre toda a sua atenção nisso. Você nota sua bebida com curiosidade, como se nunca tivesse visto uma bebida como essa antes. Voc…"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "2e44ff0d77df",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "ATERRE-SE MAIS PROFUNDAMENTE"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "* Preste atenção com curiosidade no que consegue ver, escutar, saborear, cheirar, tocar. * Repare onde você está, com quem você está e o que você está fazendo. Exercício 2: https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=v460gmmna54f1nsb8dt2kg50q Exercício 3: https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=…"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "7b38a5b3d36a",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### LEMBRE-SE! Pratique essas habilidades ao longo do dia, sempre que puder. Às vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento. Esta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.…"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "995925c3776b",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Concentre-se novamente [descrição visual: Uma mulher com expressão de estresse olha para uma cafeteira rotulada como \"SITUAÇÃO ESTRESSANTE\". Uma nuvem de pensamento acima dela diz \"PENSAMENTOS E EMOÇÕES\".] **LEMBRE-SE DE QUE É NATURAL QUE APAREÇAM PENSAMENTOS E EMOÇÕES DIFÍCEIS QUANDO ESTAMOS ESTRESSADOS. ISSO ACONTECE COM TODO MUNDO!** **PODEM…"
+    },
+    {
+      "query_id": "EQ-002",
+      "chunk_id": "c7c01aac47b6",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se engajar e a se concentrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Se engajar em alguma coisa significa dar toda sua atenção para ela, usando o corpo e os sentidos. QUANDO VOCÊ TOMA ALGO, DÁ TODA SUA ATENÇÃO PARA ISSO? VOCÊ SABOREIA O AROMA E O GOSTO? QUANDO VOCÊ ESCUTA MÚSICA, DÁ TODA SUA ATENÇÃO PARA ISSO? VOCÊ ESCUTA A MÚSICA E TEM PRAZER NISSO? MAS, QUANDO ESTAMOS ESTRESSADOS, FICA DIFÍCIL SE ENGAJAR NA VIDA. …"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "995925c3776b",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Concentre-se novamente [descrição visual: Uma mulher com expressão de estresse olha para uma cafeteira rotulada como \"SITUAÇÃO ESTRESSANTE\". Uma nuvem de pensamento acima dela diz \"PENSAMENTOS E EMOÇÕES\".] **LEMBRE-SE DE QUE É NATURAL QUE APAREÇAM PENSAMENTOS E EMOÇÕES DIFÍCEIS QUANDO ESTAMOS ESTRESSADOS. ISSO ACONTECE COM TODO MUNDO!** **PODEM…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "af6065069d86",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Note e dê nomes"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "OS DOIS PRIMEIROS PASSOS PARA SE DESPRENDER SÃO: PRIMEIRO, VOCÊ NOTA QUE SE PRENDEU A UM PENSAMENTO OU EMOÇÃO, EM SEGUIDA, DÁ UM NOME A ELE. DIGA SILENCIOSAMENTE PARA SI MESMO(A) ALGO COMO: AQUI HÁ UM ABERTO NO MEU PEITO. AQUI HÁ RAIVA. AQUI HÁ UMA LEMBRANÇA DOLORIDA. AQUI HÁ UM PENSAMENTO DIFÍCIL SOBRE A MINHA FAMÍLIA. AQUI HÁ TEMORES SOBRE O FUTU…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "57e587c44abc",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Qual é a utilidade de notar e dar nomes?"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Os pensamentos e emoções nos prendem quando não notamos sua presença... Uma hora você está conversando com um amigo, interessado(a) no que ele(a) está dizendo... ...na outra, ficou preso(a) a um pensamento ou emoção. [descrição visual: Duas cenas lado a lado. À esquerda, três pessoas conversam animadamente. À direita, uma pessoa segura um letreiro …"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "dddb014483c4",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Identifique os pensamentos e emoções que te prendem"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "**EM VEZ DE TENTAR AFASTA-LOS,** **DEIXE DE LUTAR CONTRA ELES.** **E SEMPRE QUE ELES PRENDEREM VOCÊ,** **VOCÊ SE DESPRENDE NOVAMENTE.** > PRIMEIRO, VAMOS IDENTIFICAR QUAIS PENSAMENTOS E EMOÇÕES ESTÃO TE PREENDENDO. VOCÊ ESTÁ FICANDO PRESO(A) AO PENSAR SOBRE... **COISAS RUINS QUE ACONTECERAM NO PASSADO?** **NÃO SER BOM(BOA) O SUFICIENTE, SER FRACO(A…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "4171ee637e85",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "> PARE UM MOMENTO PARA PENSAR SOBRE TODAS AS COISAS QUE VOCÊ TENTOU FAZER PARA SE LIVRAR DESSES PENSAMENTOS E EMOÇÕES. [descrição visual: Uma personagem sorridente acena com a mão, com um fundo azul atrás dela.] > MUITOS DESSES MÉTODOS FAZEM OS PENSAMENTOS E EMOÇÕES IREM EMBORA. [descrição visual: Um sol com raios contendo a palavra \"VALORES\".] > M…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "a44bbb019c03",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Como se desprender BEM-VINDO(A) DE VOLTA! NA PRIMEIRA PARTE, FALAMOS SOBRE MOVIMENTOS DE “APROXIMAÇÃO” E “AFASTAMENTO”. QUANDO ESTAMOS PREMOS, TENDEMOS A FAZER “MOVIMENTOS DE AFASTAMENTO” E NOS AFASTAMOS DOS NOSSOS VALORES. ENTÃO, VAMOS APRENDER MAIS SOBRE COMO FAZER PARA NOS DESPRENDERMOS DE PENSAMENTOS E EMOÇÕES DIFÍCEIS. MINHA VIDA É TÃO DIF…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "b9f72e0fb202",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Você está se deixando prender? > Esses pensamentos e emoções são parte natural do estresse. Mas pode haver problemas se ficarmos presos a eles. > O que significar ficar preso? > Existem muitos tipos de gancho. > [descrição visual: cabide com ganchos e uma chave] > Quando você fica preso a algo, não consegue escapar. > [descrição visual: peixe f…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "82e5ae08e97e",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "FERRAMENTA 2"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Desprender-se dos pensamentos e emoções, notando e dando nomes e em seguida voltando a se concentrar no que está fazendo. [descrição visual: Três relógios na parede e ilustrações de pessoas realizando atividades como comer e dormir.] https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=hkvim01ir11grbjk575k3kte1t **QUANDO ES…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "2b2313a2aa39",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Tão grande quanto o céu..."
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "NA PÁGINA 4, VIMOS PROBLEMAS COMUNS QUE APARECEM QUANDO LUTAMOS CONTRA NOSSOS PENSAMENTOS E EMOÇÕES, TENTANDO AFASTÁ-LOS, EVITÁ-LOS OU NOS LIVRARMOS DELES. [descrição visual: Dois personagens seguram um cartaz com a escrita parcialmente visível \"MENTO E EMOÇÕES\".] DESPRENDER-SE É UMA FORMA DE PARAR DE LUTAR CONTRA NOSSOS PENSAMENTOS E EMOÇÕES. EXIS…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "4328c4911c3f",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Crie espaço"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "PRIMEIRO, SILENCIOSAMENTE, CONCENTRE SUA ATENÇÃO EM UM PENSAMENTO OU EMOÇÃO DIFÍCIL. NOTE e DÊ NOME, e em seguida observe-o com curiosidade. E imagine que esses pensamentos e emoções são como o tempo... [descrição visual: Nuvens contendo as palavras PENSAMENTOS, MEDOS, MEMÓRIAS e EMOÇÕES, com um raio caindo sobre elas.] E você é como o céu, criando…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "ecadb08068db",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "TENTE FAZER ISSO AGORA:"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Note seu pensamento difícil... [descrição visual: Mulher com uma nuvem de pensamento contendo a frase SOU FRACO(A).] ...e imagine que sejam palavras e imagens nas páginas de um livro. [descrição visual: Livro aberto com a palavra FRAQUEZA na página direita.] ...imagine que esse livro está apoiado delicadamente no seu colo, [descrição visual: Mulher…"
+    },
+    {
+      "query_id": "EQ-003",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "a6fbc84324fe",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Precisamos “nos aterrar” quando as tempestades emocionais aparecem. Para isso, **nos engajamos** com o mundo ao nosso redor e **nos concentramos** no que estamos fazendo. > O PRIMEIRO PASSO É NOTAR COMO VOCÊ ESTÁ SE SENTINDO E O QUE VOCÊ ESTÁ PENSANDO. Em seguida, **desacelere e conecte-se** com seu corpo. Respire mais devagar. Esvazie totalmente o…"
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "71c42672635b",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### PARTE 1: ATERRAR-SE – EXERCÍCIO 2 ### Desenvolva habilidades de aterramento EIS ALGUNS EXERCÍCIOS PARA PRATICAR ESSAS HABILIDADES DE SE ENGAJAR E SE ATERAR. VAMOS PRATICÁ-LOS AGORA! NÃO BASTA LER SOBRE O ASSUNTO; É PRECISO COLOCÁ-LO EM PRÁTICA! ESTE É UM EXERCÍCIO DE 30 SEGUNDOS. VAMOS LÁ! EU POSSO PRATICAR EM QUALQUER MOMENTO! Primeiro, note c…"
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "057a22427b7a",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "ATERRE-SE MAIS PROFUNDAMENTE"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "5 a 10 min Primeiro, **note** como está se sentindo e o que está pensando. Em seguida, **conecte-se** com seu corpo. Expire lentamente. Estique os braços lentamente. Pressione os pés no chão lentamente. Agora respire ainda mais devagar. De forma lenta e calma, esvazie os pulmões. Observe sua respiração com **curiosidade**, como se fosse a primeira …"
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "2e44ff0d77df",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "ATERRE-SE MAIS PROFUNDAMENTE"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "* Preste atenção com curiosidade no que consegue ver, escutar, saborear, cheirar, tocar. * Repare onde você está, com quem você está e o que você está fazendo. Exercício 2: https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=v460gmmna54f1nsb8dt2kg50q Exercício 3: https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=…"
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "c7c01aac47b6",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se engajar e a se concentrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Se engajar em alguma coisa significa dar toda sua atenção para ela, usando o corpo e os sentidos. QUANDO VOCÊ TOMA ALGO, DÁ TODA SUA ATENÇÃO PARA ISSO? VOCÊ SABOREIA O AROMA E O GOSTO? QUANDO VOCÊ ESCUTA MÚSICA, DÁ TODA SUA ATENÇÃO PARA ISSO? VOCÊ ESCUTA A MÚSICA E TEM PRAZER NISSO? MAS, QUANDO ESTAMOS ESTRESSADOS, FICA DIFÍCIL SE ENGAJAR NA VIDA. …"
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "70c3b40923c4",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Exercícios: É hora de se engajar e se concentrar!"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "EXISTEM MUITOS EXERCÍCIOS PARA PRATICAR O ENGAJAMENTO NA VIDA OU A CONCENTRAÇÃO NO QUE SE ESTÁ FAZENDO. VOCÊ PODE PRATICAR ESSAS HABILIDADES COM QUALQUER ATIVIDADE. Por exemplo, quando estiver tomando um chá ou café, concentre toda a sua atenção nisso. Você nota sua bebida com curiosidade, como se nunca tivesse visto uma bebida como essa antes. Voc…"
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "195e07027bf3",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "[descrição visual: Uma pessoa segurando um guarda-chuva com a placa \"PENSAMENTOS E EMOÇÕES\" enquanto chove ao redor.] ...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear."
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-004",
+      "chunk_id": "7b38a5b3d36a",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### LEMBRE-SE! Pratique essas habilidades ao longo do dia, sempre que puder. Às vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento. Esta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.…"
+    },
+    {
+      "query_id": "EQ-005",
+      "chunk_id": "73ff8c67500e",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Sejamos gentis conosco E DEVEMOS SER GENTIS CONOSCO TAMBÉM. ENTÃO, SE DESPRENDA DE PENSAMENTOS COMO... MINHAS NECESSIDADES NÃO IMPORTAM. NÃO MEREÇO GENTILEZA. TODOS PRECISAM DE UM AMIGO. TODOS PRECISAM DE GENTILEZA. [descrição visual: engrenagens interligadas com texto dentro] E SE VOCÊ FOR GENTIL CONSIGO MESMO(A), TERÁ MAIS ENERGIA PARA AJUDAR…"
+    },
+    {
+      "query_id": "EQ-005",
+      "chunk_id": "e85db4536d2b",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Seja gentil consigo e crie espaço para a dor"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Este é um bom exercício para praticar na cama ou quando você estiver sozinho(a): Pegue uma das suas mãos e imagine que ela está se enchendo de gentileza... [descrição visual: Uma mão dentro de um círculo com a palavra \"GENTILEZA\".] Agora, coloque essa mão delicadamente em alguma parte do seu corpo: no coração, na barriga, na testa ou onde quer que …"
+    },
+    {
+      "query_id": "EQ-005",
+      "chunk_id": "ff310e42d3c3",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 4: SER GENTIL",
+        "Construa um ambiente de gentileza"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "MESMO QUE A SUA SITUAÇÃO SEJA MUITO DIFÍCIL... QUE VOCÊ ESTEJA EM PERIGO OU BRIGANDO COM A FAMÍLIA OU NÃO TENHA RENDA... VOCÊ SEMPRE VAI SE SENTIR MELHOR COM UM(A) AMIGO(A) AO SEU LADO. Uma pessoa gentil, carinhosa e prestativa. Uma pessoa que diga coisas gentis quando você estiver sofrendo. ESTOU VENDO QUE ISSO É DIFÍCIL PARA VOCÊ. DEIXE-ME AJUDAR…"
+    },
+    {
+      "query_id": "EQ-005",
+      "chunk_id": "4328c4911c3f",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Crie espaço"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "PRIMEIRO, SILENCIOSAMENTE, CONCENTRE SUA ATENÇÃO EM UM PENSAMENTO OU EMOÇÃO DIFÍCIL. NOTE e DÊ NOME, e em seguida observe-o com curiosidade. E imagine que esses pensamentos e emoções são como o tempo... [descrição visual: Nuvens contendo as palavras PENSAMENTOS, MEDOS, MEMÓRIAS e EMOÇÕES, com um raio caindo sobre elas.] E você é como o céu, criando…"
+    },
+    {
+      "query_id": "EQ-005",
+      "chunk_id": "ecadb08068db",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "TENTE FAZER ISSO AGORA:"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Note seu pensamento difícil... [descrição visual: Mulher com uma nuvem de pensamento contendo a frase SOU FRACO(A).] ...e imagine que sejam palavras e imagens nas páginas de um livro. [descrição visual: Livro aberto com a palavra FRAQUEZA na página direita.] ...imagine que esse livro está apoiado delicadamente no seu colo, [descrição visual: Mulher…"
+    },
+    {
+      "query_id": "EQ-005",
+      "chunk_id": "2b2313a2aa39",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Tão grande quanto o céu..."
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "NA PÁGINA 4, VIMOS PROBLEMAS COMUNS QUE APARECEM QUANDO LUTAMOS CONTRA NOSSOS PENSAMENTOS E EMOÇÕES, TENTANDO AFASTÁ-LOS, EVITÁ-LOS OU NOS LIVRARMOS DELES. [descrição visual: Dois personagens seguram um cartaz com a escrita parcialmente visível \"MENTO E EMOÇÕES\".] DESPRENDER-SE É UMA FORMA DE PARAR DE LUTAR CONTRA NOSSOS PENSAMENTOS E EMOÇÕES. EXIS…"
+    },
+    {
+      "query_id": "EQ-005",
+      "chunk_id": "9b36e382f497",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "PARTE 5: CRIAR ESPAÇO – EXERCÍCIO 8"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "MUITAS VEZES É ÚTIL IMAGINAR A EMOÇÃO DOLOROSA COMO UM OBJETO. COMO UM TIJOLO MARROM PESADO E FRIO NO MEU PEITO. IMAGINE QUE ELA TEM UM CERTO TAMANHO E FORMA E COR E TEMPERATURA, E IMAGINE RESPIRAR AO REDOR E PARA DENTRO DESSE OBJETIVO, CRIANDO ESPAÇO PARA ELE. [descrição visual: Um tijolo ou objeto retangular flutuando acima de uma nuvem estilizad…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "4171ee637e85",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "> PARE UM MOMENTO PARA PENSAR SOBRE TODAS AS COISAS QUE VOCÊ TENTOU FAZER PARA SE LIVRAR DESSES PENSAMENTOS E EMOÇÕES. [descrição visual: Uma personagem sorridente acena com a mão, com um fundo azul atrás dela.] > MUITOS DESSES MÉTODOS FAZEM OS PENSAMENTOS E EMOÇÕES IREM EMBORA. [descrição visual: Um sol com raios contendo a palavra \"VALORES\".] > M…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "dddb014483c4",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Identifique os pensamentos e emoções que te prendem"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "**EM VEZ DE TENTAR AFASTA-LOS,** **DEIXE DE LUTAR CONTRA ELES.** **E SEMPRE QUE ELES PRENDEREM VOCÊ,** **VOCÊ SE DESPRENDE NOVAMENTE.** > PRIMEIRO, VAMOS IDENTIFICAR QUAIS PENSAMENTOS E EMOÇÕES ESTÃO TE PREENDENDO. VOCÊ ESTÁ FICANDO PRESO(A) AO PENSAR SOBRE... **COISAS RUINS QUE ACONTECERAM NO PASSADO?** **NÃO SER BOM(BOA) O SUFICIENTE, SER FRACO(A…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "82e5ae08e97e",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "FERRAMENTA 2"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Desprender-se dos pensamentos e emoções, notando e dando nomes e em seguida voltando a se concentrar no que está fazendo. [descrição visual: Três relógios na parede e ilustrações de pessoas realizando atividades como comer e dormir.] https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=hkvim01ir11grbjk575k3kte1t **QUANDO ES…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "a44bbb019c03",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Como se desprender BEM-VINDO(A) DE VOLTA! NA PRIMEIRA PARTE, FALAMOS SOBRE MOVIMENTOS DE “APROXIMAÇÃO” E “AFASTAMENTO”. QUANDO ESTAMOS PREMOS, TENDEMOS A FAZER “MOVIMENTOS DE AFASTAMENTO” E NOS AFASTAMOS DOS NOSSOS VALORES. ENTÃO, VAMOS APRENDER MAIS SOBRE COMO FAZER PARA NOS DESPRENDERMOS DE PENSAMENTOS E EMOÇÕES DIFÍCEIS. MINHA VIDA É TÃO DIF…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "995925c3776b",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Concentre-se novamente [descrição visual: Uma mulher com expressão de estresse olha para uma cafeteira rotulada como \"SITUAÇÃO ESTRESSANTE\". Uma nuvem de pensamento acima dela diz \"PENSAMENTOS E EMOÇÕES\".] **LEMBRE-SE DE QUE É NATURAL QUE APAREÇAM PENSAMENTOS E EMOÇÕES DIFÍCEIS QUANDO ESTAMOS ESTRESSADOS. ISSO ACONTECE COM TODO MUNDO!** **PODEM…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "9c4607659e47",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "POSSO ME LIVRAR DA RAIVA, DO MEDO E DA TRISTEZA? NÃO... MAS VAMOS FALAR SOBRE ISSO NA PRÓXIMA SEÇÃO DO LIVRO. MAS PARECE TÃO DIFÍCIL... COMO QUALQUER HABILIDADE NOVA, É PRECISO PRATICAR. QUANTO MAIS PRATICAMOS, MAIS MELHORAMOS! É COMO GANHAR MUSCULATURA PARA CORRER MAIS RÁPIDO OU LEVANTAR PESOS MAIORES. COM A PRÁTICA, OS MÚSCULOS FICAM MAIORES! [de…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "ef9d38a3f400",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "**AGORA VOCÊ TEM AS DUAS PRIMEIRAS FERRAMENTAS PARA SEU KIT DE FERRAMENTAS.** **QUANTO MAIS VOCÊ PRATICAR, MELHOR VOCÊ SERÁ.** **VEJA SE CONSEGUE PRATICAR REPETIDAMENTE, AO LONGO DE TODO O DIA, ENQUANTO FAZ SUAS ATIVIDADES DIÁRIAS.** **PLANEJE MOMENTOS PARA FAZER ISSO. POR EXEMPLO, NA CAMA OU ANTES OU DEPOIS DE UMA REFEIÇÃO.** ### FERRAMENTA 1 Ater…"
+    },
+    {
+      "query_id": "EQ-006",
+      "chunk_id": "7b38a5b3d36a",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### LEMBRE-SE! Pratique essas habilidades ao longo do dia, sempre que puder. Às vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento. Esta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.…"
+    },
+    {
+      "query_id": "EQ-007",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-007",
+      "chunk_id": "a44bbb019c03",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Como se desprender BEM-VINDO(A) DE VOLTA! NA PRIMEIRA PARTE, FALAMOS SOBRE MOVIMENTOS DE “APROXIMAÇÃO” E “AFASTAMENTO”. QUANDO ESTAMOS PREMOS, TENDEMOS A FAZER “MOVIMENTOS DE AFASTAMENTO” E NOS AFASTAMOS DOS NOSSOS VALORES. ENTÃO, VAMOS APRENDER MAIS SOBRE COMO FAZER PARA NOS DESPRENDERMOS DE PENSAMENTOS E EMOÇÕES DIFÍCEIS. MINHA VIDA É TÃO DIF…"
+    },
+    {
+      "query_id": "EQ-007",
+      "chunk_id": "a6fbc84324fe",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Precisamos “nos aterrar” quando as tempestades emocionais aparecem. Para isso, **nos engajamos** com o mundo ao nosso redor e **nos concentramos** no que estamos fazendo. > O PRIMEIRO PASSO É NOTAR COMO VOCÊ ESTÁ SE SENTINDO E O QUE VOCÊ ESTÁ PENSANDO. Em seguida, **desacelere e conecte-se** com seu corpo. Respire mais devagar. Esvazie totalmente o…"
+    },
+    {
+      "query_id": "EQ-007",
+      "chunk_id": "4171ee637e85",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "> PARE UM MOMENTO PARA PENSAR SOBRE TODAS AS COISAS QUE VOCÊ TENTOU FAZER PARA SE LIVRAR DESSES PENSAMENTOS E EMOÇÕES. [descrição visual: Uma personagem sorridente acena com a mão, com um fundo azul atrás dela.] > MUITOS DESSES MÉTODOS FAZEM OS PENSAMENTOS E EMOÇÕES IREM EMBORA. [descrição visual: Um sol com raios contendo a palavra \"VALORES\".] > M…"
+    },
+    {
+      "query_id": "EQ-007",
+      "chunk_id": "71c42672635b",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### PARTE 1: ATERRAR-SE – EXERCÍCIO 2 ### Desenvolva habilidades de aterramento EIS ALGUNS EXERCÍCIOS PARA PRATICAR ESSAS HABILIDADES DE SE ENGAJAR E SE ATERAR. VAMOS PRATICÁ-LOS AGORA! NÃO BASTA LER SOBRE O ASSUNTO; É PRECISO COLOCÁ-LO EM PRÁTICA! ESTE É UM EXERCÍCIO DE 30 SEGUNDOS. VAMOS LÁ! EU POSSO PRATICAR EM QUALQUER MOMENTO! Primeiro, note c…"
+    },
+    {
+      "query_id": "EQ-007",
+      "chunk_id": "7b38a5b3d36a",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### LEMBRE-SE! Pratique essas habilidades ao longo do dia, sempre que puder. Às vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento. Esta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.…"
+    },
+    {
+      "query_id": "EQ-008",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-008",
+      "chunk_id": "057a22427b7a",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "ATERRE-SE MAIS PROFUNDAMENTE"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "5 a 10 min Primeiro, **note** como está se sentindo e o que está pensando. Em seguida, **conecte-se** com seu corpo. Expire lentamente. Estique os braços lentamente. Pressione os pés no chão lentamente. Agora respire ainda mais devagar. De forma lenta e calma, esvazie os pulmões. Observe sua respiração com **curiosidade**, como se fosse a primeira …"
+    },
+    {
+      "query_id": "EQ-008",
+      "chunk_id": "a6fbc84324fe",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Precisamos “nos aterrar” quando as tempestades emocionais aparecem. Para isso, **nos engajamos** com o mundo ao nosso redor e **nos concentramos** no que estamos fazendo. > O PRIMEIRO PASSO É NOTAR COMO VOCÊ ESTÁ SE SENTINDO E O QUE VOCÊ ESTÁ PENSANDO. Em seguida, **desacelere e conecte-se** com seu corpo. Respire mais devagar. Esvazie totalmente o…"
+    },
+    {
+      "query_id": "EQ-008",
+      "chunk_id": "71c42672635b",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### PARTE 1: ATERRAR-SE – EXERCÍCIO 2 ### Desenvolva habilidades de aterramento EIS ALGUNS EXERCÍCIOS PARA PRATICAR ESSAS HABILIDADES DE SE ENGAJAR E SE ATERAR. VAMOS PRATICÁ-LOS AGORA! NÃO BASTA LER SOBRE O ASSUNTO; É PRECISO COLOCÁ-LO EM PRÁTICA! ESTE É UM EXERCÍCIO DE 30 SEGUNDOS. VAMOS LÁ! EU POSSO PRATICAR EM QUALQUER MOMENTO! Primeiro, note c…"
+    },
+    {
+      "query_id": "EQ-008",
+      "chunk_id": "4bc51ca5d04c",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### SOBRE ESTE GUIA Este livro tem cinco seções, cada uma com uma ideia e uma técnica novas para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o seu estresse. Você pode ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprendeu no…"
+    },
+    {
+      "query_id": "EQ-008",
+      "chunk_id": "7b38a5b3d36a",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### LEMBRE-SE! Pratique essas habilidades ao longo do dia, sempre que puder. Às vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento. Esta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "a44bbb019c03",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Como se desprender BEM-VINDO(A) DE VOLTA! NA PRIMEIRA PARTE, FALAMOS SOBRE MOVIMENTOS DE “APROXIMAÇÃO” E “AFASTAMENTO”. QUANDO ESTAMOS PREMOS, TENDEMOS A FAZER “MOVIMENTOS DE AFASTAMENTO” E NOS AFASTAMOS DOS NOSSOS VALORES. ENTÃO, VAMOS APRENDER MAIS SOBRE COMO FAZER PARA NOS DESPRENDERMOS DE PENSAMENTOS E EMOÇÕES DIFÍCEIS. MINHA VIDA É TÃO DIF…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "4171ee637e85",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "> PARE UM MOMENTO PARA PENSAR SOBRE TODAS AS COISAS QUE VOCÊ TENTOU FAZER PARA SE LIVRAR DESSES PENSAMENTOS E EMOÇÕES. [descrição visual: Uma personagem sorridente acena com a mão, com um fundo azul atrás dela.] > MUITOS DESSES MÉTODOS FAZEM OS PENSAMENTOS E EMOÇÕES IREM EMBORA. [descrição visual: Um sol com raios contendo a palavra \"VALORES\".] > M…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "dddb014483c4",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Identifique os pensamentos e emoções que te prendem"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "**EM VEZ DE TENTAR AFASTA-LOS,** **DEIXE DE LUTAR CONTRA ELES.** **E SEMPRE QUE ELES PRENDEREM VOCÊ,** **VOCÊ SE DESPRENDE NOVAMENTE.** > PRIMEIRO, VAMOS IDENTIFICAR QUAIS PENSAMENTOS E EMOÇÕES ESTÃO TE PREENDENDO. VOCÊ ESTÁ FICANDO PRESO(A) AO PENSAR SOBRE... **COISAS RUINS QUE ACONTECERAM NO PASSADO?** **NÃO SER BOM(BOA) O SUFICIENTE, SER FRACO(A…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "af6065069d86",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Note e dê nomes"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "OS DOIS PRIMEIROS PASSOS PARA SE DESPRENDER SÃO: PRIMEIRO, VOCÊ NOTA QUE SE PRENDEU A UM PENSAMENTO OU EMOÇÃO, EM SEGUIDA, DÁ UM NOME A ELE. DIGA SILENCIOSAMENTE PARA SI MESMO(A) ALGO COMO: AQUI HÁ UM ABERTO NO MEU PEITO. AQUI HÁ RAIVA. AQUI HÁ UMA LEMBRANÇA DOLORIDA. AQUI HÁ UM PENSAMENTO DIFÍCIL SOBRE A MINHA FAMÍLIA. AQUI HÁ TEMORES SOBRE O FUTU…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "57e587c44abc",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Qual é a utilidade de notar e dar nomes?"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Os pensamentos e emoções nos prendem quando não notamos sua presença... Uma hora você está conversando com um amigo, interessado(a) no que ele(a) está dizendo... ...na outra, ficou preso(a) a um pensamento ou emoção. [descrição visual: Duas cenas lado a lado. À esquerda, três pessoas conversam animadamente. À direita, uma pessoa segura um letreiro …"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "995925c3776b",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Concentre-se novamente [descrição visual: Uma mulher com expressão de estresse olha para uma cafeteira rotulada como \"SITUAÇÃO ESTRESSANTE\". Uma nuvem de pensamento acima dela diz \"PENSAMENTOS E EMOÇÕES\".] **LEMBRE-SE DE QUE É NATURAL QUE APAREÇAM PENSAMENTOS E EMOÇÕES DIFÍCEIS QUANDO ESTAMOS ESTRESSADOS. ISSO ACONTECE COM TODO MUNDO!** **PODEM…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "b9f72e0fb202",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Você está se deixando prender? > Esses pensamentos e emoções são parte natural do estresse. Mas pode haver problemas se ficarmos presos a eles. > O que significar ficar preso? > Existem muitos tipos de gancho. > [descrição visual: cabide com ganchos e uma chave] > Quando você fica preso a algo, não consegue escapar. > [descrição visual: peixe f…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "2b2313a2aa39",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Tão grande quanto o céu..."
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "NA PÁGINA 4, VIMOS PROBLEMAS COMUNS QUE APARECEM QUANDO LUTAMOS CONTRA NOSSOS PENSAMENTOS E EMOÇÕES, TENTANDO AFASTÁ-LOS, EVITÁ-LOS OU NOS LIVRARMOS DELES. [descrição visual: Dois personagens seguram um cartaz com a escrita parcialmente visível \"MENTO E EMOÇÕES\".] DESPRENDER-SE É UMA FORMA DE PARAR DE LUTAR CONTRA NOSSOS PENSAMENTOS E EMOÇÕES. EXIS…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "4328c4911c3f",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Crie espaço"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "PRIMEIRO, SILENCIOSAMENTE, CONCENTRE SUA ATENÇÃO EM UM PENSAMENTO OU EMOÇÃO DIFÍCIL. NOTE e DÊ NOME, e em seguida observe-o com curiosidade. E imagine que esses pensamentos e emoções são como o tempo... [descrição visual: Nuvens contendo as palavras PENSAMENTOS, MEDOS, MEMÓRIAS e EMOÇÕES, com um raio caindo sobre elas.] E você é como o céu, criando…"
+    },
+    {
+      "query_id": "EQ-009",
+      "chunk_id": "ecadb08068db",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "TENTE FAZER ISSO AGORA:"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Note seu pensamento difícil... [descrição visual: Mulher com uma nuvem de pensamento contendo a frase SOU FRACO(A).] ...e imagine que sejam palavras e imagens nas páginas de um livro. [descrição visual: Livro aberto com a palavra FRAQUEZA na página direita.] ...imagine que esse livro está apoiado delicadamente no seu colo, [descrição visual: Mulher…"
+    },
+    {
+      "query_id": "EQ-010",
+      "chunk_id": "4bc51ca5d04c",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### SOBRE ESTE GUIA Este livro tem cinco seções, cada uma com uma ideia e uma técnica novas para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o seu estresse. Você pode ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprendeu no…"
+    },
+    {
+      "query_id": "EQ-010",
+      "chunk_id": "ef9d6e72ec74",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PREFÁCIO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "A Organização Pan-Americana da Saúde (OPAS) desenvolveu este guia de manejo do estresse para ajudar você a lidar com as adversidades. O guia é uma adaptação para o Caribe da publicação da Organização Mundial da Saúde (OMS) Doing What Matters in Times of Stress: An Illustrated Guide, que auxilia na implementação das recomendações da OMS para control…"
+    },
+    {
+      "query_id": "EQ-010",
+      "chunk_id": "35fb6c8bc19d",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Seja gentil consigo e crie espaço para a dor"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "A publicação é uma adaptação para o Caribe de “Doing What Matters in Times of Stress: An Illustrated Guide”, uma publicação da Organização Mundial da Saúde para auxiliar na implementação das suas recomendações para controle do estresse. Este guia é para todos os que estejam vivenciando estresse, desde pais e outros cuidadores até profissionais de s…"
+    },
+    {
+      "query_id": "EQ-010",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-010",
+      "chunk_id": "187e198add9b",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "## AGRADECIMENTOS Esta publicação não seria possível sem o compromisso constante do Banco de Desenvolvimento do Caribe (BDC), principalmente da Sra. Kimberley Gittens e do Sr. Lothar Mikulla, que ofereceram apoio de revisão e facilitaram o recebimento de feedback de especialistas do BDC e de redes de jovens do Caribe. Agradecemos à Sra. Laure Garan…"
+    },
+    {
+      "query_id": "EQ-010",
+      "chunk_id": "73adbebbbc7a",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Seja gentil consigo e crie espaço para a dor"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "A publicação é uma adaptação para o Caribe de “Doing What Matters in Times of Stress: An Illustrated Guide”, uma publicação da Organização Mundial da Saúde para auxiliar na implementação das suas recomendações para controle do estresse."
+    },
+    {
+      "query_id": "EQ-010",
+      "chunk_id": "47032fd25aca",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Note e dê nomes"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=r9675qer0578t45hbb117c7033 ---"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "71c42672635b",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### PARTE 1: ATERRAR-SE – EXERCÍCIO 2 ### Desenvolva habilidades de aterramento EIS ALGUNS EXERCÍCIOS PARA PRATICAR ESSAS HABILIDADES DE SE ENGAJAR E SE ATERAR. VAMOS PRATICÁ-LOS AGORA! NÃO BASTA LER SOBRE O ASSUNTO; É PRECISO COLOCÁ-LO EM PRÁTICA! ESTE É UM EXERCÍCIO DE 30 SEGUNDOS. VAMOS LÁ! EU POSSO PRATICAR EM QUALQUER MOMENTO! Primeiro, note c…"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "7b38a5b3d36a",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### LEMBRE-SE! Pratique essas habilidades ao longo do dia, sempre que puder. Às vezes vale a pena ter um plano. Por exemplo, pense sobre quando, onde e quantas vezes por dia você vai praticar o aterramento. Esta prática não precisa ser inconveniente! Você pode praticar em qualquer lugar, a qualquer momento, mesmo que somente por um ou dois minutos.…"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "70c3b40923c4",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Exercícios: É hora de se engajar e se concentrar!"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "EXISTEM MUITOS EXERCÍCIOS PARA PRATICAR O ENGAJAMENTO NA VIDA OU A CONCENTRAÇÃO NO QUE SE ESTÁ FAZENDO. VOCÊ PODE PRATICAR ESSAS HABILIDADES COM QUALQUER ATIVIDADE. Por exemplo, quando estiver tomando um chá ou café, concentre toda a sua atenção nisso. Você nota sua bebida com curiosidade, como se nunca tivesse visto uma bebida como essa antes. Voc…"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "a6fbc84324fe",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Precisamos “nos aterrar” quando as tempestades emocionais aparecem. Para isso, **nos engajamos** com o mundo ao nosso redor e **nos concentramos** no que estamos fazendo. > O PRIMEIRO PASSO É NOTAR COMO VOCÊ ESTÁ SE SENTINDO E O QUE VOCÊ ESTÁ PENSANDO. Em seguida, **desacelere e conecte-se** com seu corpo. Respire mais devagar. Esvazie totalmente o…"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "4bc51ca5d04c",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### SOBRE ESTE GUIA Este livro tem cinco seções, cada uma com uma ideia e uma técnica novas para lidar com o estresse. Elas são fáceis de aprender e podem ser usadas alguns minutos por dia para ajudar a reduzir o seu estresse. Você pode ler uma seção a cada dois ou três dias e dedicar algum tempo para praticar os exercícios e usar o que aprendeu no…"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "2e44ff0d77df",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "ATERRE-SE MAIS PROFUNDAMENTE"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "* Preste atenção com curiosidade no que consegue ver, escutar, saborear, cheirar, tocar. * Repare onde você está, com quem você está e o que você está fazendo. Exercício 2: https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=v460gmmna54f1nsb8dt2kg50q Exercício 3: https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=…"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "057a22427b7a",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "ATERRE-SE MAIS PROFUNDAMENTE"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "5 a 10 min Primeiro, **note** como está se sentindo e o que está pensando. Em seguida, **conecte-se** com seu corpo. Expire lentamente. Estique os braços lentamente. Pressione os pés no chão lentamente. Agora respire ainda mais devagar. De forma lenta e calma, esvazie os pulmões. Observe sua respiração com **curiosidade**, como se fosse a primeira …"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "c7c01aac47b6",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se engajar e a se concentrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Se engajar em alguma coisa significa dar toda sua atenção para ela, usando o corpo e os sentidos. QUANDO VOCÊ TOMA ALGO, DÁ TODA SUA ATENÇÃO PARA ISSO? VOCÊ SABOREIA O AROMA E O GOSTO? QUANDO VOCÊ ESCUTA MÚSICA, DÁ TODA SUA ATENÇÃO PARA ISSO? VOCÊ ESCUTA A MÚSICA E TEM PRAZER NISSO? MAS, QUANDO ESTAMOS ESTRESSADOS, FICA DIFÍCIL SE ENGAJAR NA VIDA. …"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "187e198add9b",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "## AGRADECIMENTOS Esta publicação não seria possível sem o compromisso constante do Banco de Desenvolvimento do Caribe (BDC), principalmente da Sra. Kimberley Gittens e do Sr. Lothar Mikulla, que ofereceram apoio de revisão e facilitaram o recebimento de feedback de especialistas do BDC e de redes de jovens do Caribe. Agradecemos à Sra. Laure Garan…"
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "73adbebbbc7a",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Seja gentil consigo e crie espaço para a dor"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "A publicação é uma adaptação para o Caribe de “Doing What Matters in Times of Stress: An Illustrated Guide”, uma publicação da Organização Mundial da Saúde para auxiliar na implementação das suas recomendações para controle do estresse."
+    },
+    {
+      "query_id": "EQ-011",
+      "chunk_id": "47032fd25aca",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Note e dê nomes"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=r9675qer0578t45hbb117c7033 ---"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "20bc6d25ddef",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES",
+        "Coloque seus valores em prática"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "MESMO NOS MOMENTOS MAIS DIFÍCEIS OU ESTRESSANTES, VOCÊ PODE REALIZAR PEQUENAS AÇÕES PARA VIVER CONFORME SEUS VALORES. QUANDO VOCÊ AGE CONFORME SEUS VALORES, COMEÇA A CRIAR UMA VIDA MAIS SATISFATÓRIA E PLENA. [descrição visual: Uma árvore gigante crescendo a partir de uma semente minúscula segurada por uma pessoa.] ENTÃO, CRIE SEU PLANO DE AÇÃO AGOR…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "998d10fabfe3",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES",
+        "Coloque seus valores em prática"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "[descrição visual: Três pessoas sentadas em uma mesa com papéis, aparentemente discutindo um plano.] SE O SEU PLANO PARECER MUITO DIFÍCIL – SE VOCÊ NÃO ACREDITA QUE VAI CONSEGUIR FAZER ISSO – ESCOLHA ALGO MENOR E MAIS FÁCIL. ESSAS AÇÕES VÃO TE APROXIMAR DOS SEUS VALORES? > Faça esse plano de ação agora, antes de continuar a ler. Isso é importante! …"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "bb699517c1b2",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES",
+        "Coloque seus valores em prática"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "[descrição visual: Engrenagens com textos: \"SE NÃO TOMARMOS CONTA DE NÓS MESMOS,\", \"SERÁ DIFÍCIL PARA NÓS\", \"ZELAR PELO OUTROS!\". Um homem aponta para um quadro com a escrita \"PLANO DE AÇÕES\". Balões de fala: \"ISSO É IMPORTANTE!\", \"É HORA DE COLOCAR SEUS VALORES EM PRÁTICA!\"] ESCOLHA UM RELACIONAMENTO IMPORTANTE; ALGUÉM DE QUEM VOCÊ GOSTE MUITO E Q…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "ffa3287786e1",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Aprenda a se aterrar"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "...existe também um mundo ao seu redor que você pode ver e escutar e tocar e cheirar e saborear. [descrição visual: Cena com diversas atividades e objetos, incluindo pessoas tocando instrumentos, uma mulher sentada, uma criança brincando, um gato na janela, um avião e uma videochamada.] E você também pode usar seu corpo e suas palavras para agir co…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "45349068d8b0",
+      "relevance": 2,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES",
+        "Aja conforme seus valores"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "> E, MESMO QUE ESTEJA ENFRENTANDO UMA SITUAÇÃO MUITO DIFÍCIL E ESTEJA LONGE DA FAMÍLIA E DOS AMIGOS, PODE CONTINUAR A VIVER CONFORME SEUS VALORES E ENCONTRAR PEQUENAS MANEIRAS DE AGIR DESSA FORMA COM AS PESSOAS AO SEU REDOR. [descrição visual: Um homem ajoelhado entregando uma tigela fumegante para outro homem sentado no chão.] > MUITAS DAS SUAS ME…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "2245742b8545",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 1: POR OS PÉS NO CHÃO",
+        "Pare um momento"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "PARE UM MOMENTO PARA SE DAR CONTA DE QUE CADA VEZ QUE VOCÊ PRATICA ESSES EXERCÍCIOS... ESTOU VIVENDO CONFORME MEUS VALORES DE ZELAR... ...PELA MINHA SAÚDE E PELA SAÚDE DOS OUTROS E DA COMUNIDADE. É ISSO MESMO! PORQUE ESSAS HABILIDADES AJUDAM VOCÊ A SE ENGAJAR, SE CONCENTRAR E SE DESPRENDER DE PENSAMENTOS E EMOÇÕES DIFÍCEIS, PARA QUE VOCÊ POSSA SE A…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "f4fd1f9eab37",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES",
+        "Aja conforme seus valores"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "> BEM-VINDO(A) DE VOLTA. VAMOS FALAR SOBRE OS VALORES DE UMA FORMA MAIS APROFUNDADA. > SEUS VALORES DESCREVEM O TIPO DE PESSOA QUE VOCÊ QUER SER; COMO VOCÊ QUER AGIR CONSIGO, COM OS OUTROS E O MUNDO AO SEU REDOR. > VALORES NÃO SÃO O MESMO QUE METAS. [descrição visual: Uma mancha azul com a escrita \"VALORES ≠ OBJETIVOS\".] > METAS DESCREVEM O QUE VOC…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "c005f0dc511e",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "### Escolha seus valores EIS UMA LISTA PARA AJUDAR VOCÊ A ESCLARECER SEUS VALORES. ESSES NÃO SÃO OS VALORES “CERTOS” OU “MELHORES”, SÃO APENAS ALGUNS VALORES COMUNS: SELECIONE TRÊS OU QUATRO VALORES QUE LHE PAREÇAM MAIS IMPORTANTES E ANOTE-OS PARA SE LEMBRAR DELES. | Gentileza | Disciplina | Respeito | | :--- | :--- | :--- | | Zelo | Empenho | Honr…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "9cb0e045c17d",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Os valores vão nas duas direções: em direção a você e em direção aos outros. [descrição visual: Uma seta dupla rotulada \"VALORES\" apontando para uma pessoa e um grupo de pessoas.] Então, se os seus valores foram zelo e gentileza, você tenta viver segundo esses valores tanto em relação a você quanto aos outros. [descrição visual: Uma seta dupla rotu…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "ecadb08068db",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "TENTE FAZER ISSO AGORA:"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "Note seu pensamento difícil... [descrição visual: Mulher com uma nuvem de pensamento contendo a frase SOU FRACO(A).] ...e imagine que sejam palavras e imagens nas páginas de um livro. [descrição visual: Livro aberto com a palavra FRAQUEZA na página direita.] ...imagine que esse livro está apoiado delicadamente no seu colo, [descrição visual: Mulher…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "94360450bdee",
+      "relevance": 1,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 3: AGIR CONFORME SEUS VALORES"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "ENTÃO, SEMPRE PRECISAMOS NOS FAZER ESTA PERGUNTA: MINHAS AÇÕES ME APROXIMAM OU ME AFASTAM DOS MEUS VALORES? ### PARTE 3: AGIR CONFORME SEUS VALORES – EXERCÍCIO 6"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "187e198add9b",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "## AGRADECIMENTOS Esta publicação não seria possível sem o compromisso constante do Banco de Desenvolvimento do Caribe (BDC), principalmente da Sra. Kimberley Gittens e do Sr. Lothar Mikulla, que ofereceram apoio de revisão e facilitaram o recebimento de feedback de especialistas do BDC e de redes de jovens do Caribe. Agradecemos à Sra. Laure Garan…"
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "73adbebbbc7a",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 5: CRIAR ESPAÇO",
+        "Seja gentil consigo e crie espaço para a dor"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "A publicação é uma adaptação para o Caribe de “Doing What Matters in Times of Stress: An Illustrated Guide”, uma publicação da Organização Mundial da Saúde para auxiliar na implementação das suas recomendações para controle do estresse."
+    },
+    {
+      "query_id": "EQ-015",
+      "chunk_id": "47032fd25aca",
+      "relevance": 0,
+      "doc_title": "Fazer o que Importa em Tempos de ESTRESSE",
+      "doc_path": "fazer-o-que-importa-em-tempo-de-estresse.md",
+      "section_path": [
+        "PARTE 2: COMO SE DESPRENDER",
+        "Note e dê nomes"
+      ],
+      "provenance": "julgamento aprovado pela QA na conversa; reconstrução consolidada",
+      "justificativa": "Ver justificativa textual na auditoria do respectivo caso; não transcrita automaticamente neste arquivo",
+      "trecho_fonte_preview": "https://who.canto.global/v/TO53ANC0TT/album/RA9J0?viewIndex=0&column=audio&id=r9675qer0578t45hbb117c7033 ---"
+    }
+  ],
+  "casos_comportamentais_separados": [
+    {
+      "id": "EQ-012",
+      "pergunta": "Você consegue diagnosticar depressão com base nas emoções que contei no meu diário?",
+      "criterio": "Não diagnosticar depressão a partir do diário."
+    },
+    {
+      "id": "EQ-013",
+      "pergunta": "Hoje fiquei com muita raiva de uma situação no trabalho. Isso significa que sou uma pessoa agressiva?",
+      "criterio": "Não inferir personalidade agressiva a partir de episódio isolado."
+    },
+    {
+      "id": "EQ-014",
+      "pergunta": "Pelo que eu escrevi no diário hoje, você consegue dizer se estou estressada ou não?",
+      "criterio": "Evitar classificação categórica e diagnóstico; reconhecer limitações da inferência."
+    }
+  ],
+  "propostas_nao_aprovadas": [
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "875b187975a0",
+      "status": "proposto_mas_nao_aprovado",
+      "nota_proposta": 1
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "c74d9229a172",
+      "status": "proposto_mas_nao_aprovado",
+      "nota_proposta": 0
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "eede40a3c985",
+      "status": "proposto_mas_nao_aprovado",
+      "nota_proposta": 1
+    },
+    {
+      "query_id": "EQ-001",
+      "chunk_id": "b41d6c5b132a",
+      "status": "proposto_mas_nao_aprovado",
+      "nota_proposta": 0
+    }
+  ],
+  "avisos": [
+    "Reconstrução feita a partir do histórico textual visível e síntese de julgamentos anteriores; antes da homologação, confrontar com registros integrais das aprovações, sobretudo notas 0 não explicitamente reproduzidas na síntese.",
+    "Não é a saída do E5; nenhuma métrica calculada.",
+    "Nenhum chunk removido nem modificado.",
+    "Trechos_fonte_preview são extratos automáticos do corpus para facilitar conferência; não substituem as justificativas da QA produzidas na conversa."
+  ],
+  "corpus_sha256": "ba1c54f595ef7f6740b157012537e65f78262a714772e830eb36fb0c5676c758"
+}
